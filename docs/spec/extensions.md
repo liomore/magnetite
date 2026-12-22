@@ -99,11 +99,12 @@ Settings.
   site.
 - The popup is a small window of its own. Its title row, a slim strip with
   the extension's name on one line and a close button, shows above it
-  while the pointer is over it (on Wayland always) and moves it. It stays
-  open while the page, the app or another window is used, and in front of
-  its page's window, also when the page is clicked; other windows and apps
-  can still cover it. It keeps its place on screen, also on another
-  display: moving the page's window leaves it where it is. Once moved by
+  while the pointer is over it (on Wayland always) and moves it (not on
+  Linux). It stays open while the page, the app or another window is used,
+  and in front of its page's window, also when the page is clicked; other
+  windows and apps can still cover it (with X11 not while its page shows).
+  It keeps its place on screen, also on another display: moving the page's
+  window leaves it where it is (on Wayland it moves with it). Once moved by
   its title row, the extension's next popup opens at that place, at the
   same distance from the page's corner, also after a restart and outside
   the page's window; a move in a private window is not kept. Other
