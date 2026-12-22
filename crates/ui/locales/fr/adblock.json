@@ -1,12 +1,12 @@
 {
   "enabled": {
     "label": "Bloquer les publicités et les traqueurs",
-    "hint": "Durant la navigation, Magnetite bloquera le chargement des requêtes vers les serveurs publicitaires et de pistage, en fonction des listes que vous choisissez ci-dessous."
+    "hint": "Les requêtes des pages web vers les serveurs publicitaires et de pistage sont bloquées avant leur chargement, uniquement selon les listes choisies ci-dessous."
   },
   "lists": {
     "title": "Listes de filtrage",
     "hint": "Ces listes sont tenues par des bénévoles. Ce que vous consultez n’est jamais envoyé.",
-    "hint_help": "Chaque liste sélectionnée fait l'objet d'un téléchargement initial auprès de son éditeur, qui peut voir votre adresse IP à l'instar de n’importe quel site web auquel vous accédez durant vos navigations, puis chaque liste est actualisée tous les quatre jours.",
+    "hint_help": "Chaque liste choisie est téléchargée depuis son éditeur (qui voit votre adresse IP comme n’importe quel site web), puis actualisée tous les quatre jours.",
     "none_chosen": "Sélectionnez au moins une liste : sans liste, rien n’est bloqué.",
     "from": "Depuis {host}.",
     "downloading": "Téléchargement en cours…",
@@ -14,8 +14,8 @@
     "updated": "Dernière mise à jour : {when}"
   },
   "allowed": {
-    "title": "Sites où le filtrage n'est pas activé",
-    "hint": "Pour les sites qui dysfonctionnent si le filtrage est activé, vous pouvez contrôler le filtrage dans le panneau de contrôle du site (le bouton à gauche de l’adresse).",
+    "title": "Sites où le filtrage n’est pas activé",
+    "hint": "Pour les sites qui dysfonctionnent avec le filtrage, vous pouvez le désactiver depuis le panneau du site (le bouton à gauche de l’adresse).",
     "none": "Aucun.",
     "block_again": "Activer à nouveau le filtrage"
   }

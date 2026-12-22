@@ -13,9 +13,9 @@
   },
   "licence": {
     "label": "Licence",
-    "hint": "Magnetite est mis à votre disposition sous la licence publique de l’Union Européenne 1.2 (European Union Public Licence 1.2) et peut être librement utilisé, étudié, partagé ou modifié. Les modifications que vous partagez le sont sous cette même licence. Magnetite inclut des logiciels Open Source soumis à diverses autres licences, tels que le Chromium Embedded Framework ; les licences de ces logiciels s’appliquent indépendamment de l’EUPL. Ce logiciel utilise du code de FFmpeg sous licence LGPLv2.1. Pour la liste complète des logiciels Open Source inclus dans Magnetite, des licences applicables et des instructions permettant d’obtenir le code source de chacun indépendamment de Magnetite, consultez « Licences Open Source ». Pour la liste des logiciels Open Source inclus dans le Chromium Embedded Framework, consultez « Licences de Chromium ».",
+    "hint": "Magnetite est mis à votre disposition sous la licence publique de l’Union européenne 1.2 (EUPL 1.2) et peut être librement utilisé, étudié, partagé ou modifié. Les modifications que vous partagez le sont sous cette même licence. Magnetite inclut des logiciels open source soumis à diverses autres licences, tels que le Chromium Embedded Framework ; les licences de ces logiciels s’appliquent indépendamment de l’EUPL. Ce logiciel utilise du code de FFmpeg sous licence LGPLv2.1. Pour la liste complète des logiciels open source inclus dans Magnetite, des licences applicables et des instructions permettant d’obtenir le code source de chacun indépendamment de Magnetite, consultez « Licences open source ». Pour la liste des logiciels open source inclus dans le Chromium Embedded Framework, consultez « Licences de Chromium ».",
     "eupl": "La licence EUPL 1.2",
-    "open_source": "Licences Open Source",
+    "open_source": "Licences open source",
     "chromium": "Licences de Chromium"
   },
   "copyright": "© les contributeurs de Magnetite.",
@@ -28,17 +28,17 @@
     "up_to_date": "Magnetite est à jour. Dernière vérification : {when}.",
     "available": "Magnetite {version} est disponible.",
     "system_update": "Magnetite {version} est disponible et sera installé par votre système ou votre gestionnaire de paquets.",
-    "installing": "Installation de la version {version} en cours... Magnetite redémarrera une fois prêt.",
+    "installing": "Installation de la version {version} en cours… Magnetite redémarrera une fois prêt.",
     "check_failed": "La dernière vérification a échoué : {error}",
-    "install_failed": "La mise à jour n'a pas réussi à s'installer : {error}",
+    "install_failed": "Impossible d’installer la mise à jour : {error}",
     "whats_new": "Nouveautés",
-    "restart": "Redémarrer le navigateur pour mettre à jour",
+    "restart": "Redémarrer pour mettre à jour",
     "download": "Télécharger",
     "how_to": "Comment mettre à jour",
     "check_now": "Vérifier maintenant",
     "auto": "Rechercher automatiquement les mises à jour",
     "auto_hint": "Recherche une nouvelle version au lancement, puis toutes les cinq heures.",
-    "auto_hint_help": "Magnetite ne fait qu'interroger la page GitHub du projet. Aucune information permettant de vous identifier n’est envoyé en dehors de la connexion elle-même, et chaque mise à jour doit porter une signature valide de la clé de publication du projet avant d’être installée."
+    "auto_hint_help": "Magnetite ne fait qu’interroger la page GitHub du projet. Aucune information permettant de vous identifier n’est envoyée en dehors de la connexion elle-même, et chaque mise à jour doit porter une signature valide de la clé de publication du projet avant d’être installée."
   },
   "system_dialog": {
     "title": "Magnetite {version} est disponible",

@@ -1,14 +1,14 @@
 {
   "spaces": {
     "label": "Espaces",
-    "hint": "Un espace réservé à cet appareil n’est pas synchronisé : les appareils qui le synchronisent encore le perdent à leur prochaine synchronisation.",
+    "hint": "Un espace limité à cet appareil n’est pas synchronisé : il disparaîtra de vos autres appareils lors de leur prochaine synchronisation.",
     "hint_help": "Les profils et les favoris utilisés uniquement par ces espaces restent ici aussi.",
     "only": "Uniquement sur cet appareil",
     "only_switch": "Garder {space} uniquement sur cet appareil"
   },
   "favorites": {
     "label": "Favoris",
-    "hint": "Un favori réservé à cet appareil n’est pas synchronisé : les appareils qui le synchronisent encore le perdent à leur prochaine synchronisation.",
+    "hint": "Un favori limité à cet appareil n’est pas synchronisé : il disparaîtra de vos autres appareils lors de leur prochaine synchronisation.",
     "hint_help": "Un profil utilisé uniquement par ces favoris reste ici aussi. Un favori doté de son propre profil reste sur les appareils qui l’ont déjà jusqu’à ce que vous l’y supprimiez.",
     "only": "Uniquement sur cet appareil",
     "only_switch": "Garder {favorite} uniquement sur cet appareil",
@@ -24,7 +24,7 @@
   "code": {
     "label": "Votre code de synchronisation",
     "hint": "Saisissez ces 24 mots sur un autre appareil pour le synchroniser. Ils sont la seule clé de vos données synchronisées : personne ne peut les récupérer pour vous.",
-    "hint_help": "Sur un téléphone, « Scanner le code QR » dans Magnetite lit le code QR à la place ; un téléphone sans cette étape accepte les mots. Le code QR contient aussi les mots. Le serveur ne peut pas lire vos données.",
+    "hint_help": "Sur téléphone, « Scanner le code QR » dans Magnetite permet de scanner ce code au lieu de saisir les 24 mots (le QR code les contient également). Si votre téléphone ne propose pas cette option, saisissez simplement les mots. Le serveur ne peut jamais lire vos données.",
     "write_down": "Notez ces mots ou conservez-les dès maintenant dans votre gestionnaire de mots de passe.",
     "qr_label": "Votre code de synchronisation sous forme de code QR",
     "qr_caption": "Pour « Scanner le code QR » dans Magnetite sur un téléphone",
@@ -33,7 +33,7 @@
   },
   "stop": {
     "label": "Arrêter la synchronisation",
-    "hint": "Quitter la chaîne la conserve, ainsi que vos autres appareils. La supprimer efface du serveur la chaîne et toutes ses données, pour tous les appareils.",
+    "hint": "Quitter la chaîne déconnecte uniquement cet appareil : vos autres appareils restent synchronisés. Supprimer la chaîne efface définitivement toutes ses données du serveur, pour l’ensemble de vos appareils.",
     "leave": "Quitter sur cet appareil",
     "delete": "Supprimer la chaîne de synchronisation…",
     "delete_confirm": "Cliquez à nouveau pour la supprimer du serveur"
@@ -64,7 +64,7 @@
     "typed": "{typed} mots sur 24",
     "join": "Rejoindre"
   },
-  "zero_knowledge": "Aucune connaissance : le serveur ne voit qu’une clé anonyme et des données chiffrées complétées à des tailles fixes. Ni e-mail, ni mot de passe, ni noms d’appareils, ni contenu.",
+  "zero_knowledge": "Chiffrement de bout en bout (zero-knowledge) : le serveur ne voit qu’un identifiant anonyme et des données chiffrées de taille uniformisée. Ni e-mail, ni mot de passe, ni noms d’appareils, ni contenu.",
   "kept_own": "La durée de conservation d’une chaîne inutilisée dépend de l’administrateur du serveur.",
   "kept_public": "Les chaînes inutilisées pendant 400 jours sont supprimées."
 }

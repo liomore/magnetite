@@ -1,7 +1,7 @@
 {
   "space": {
-    "label": "Gérer les signets de l'espace :",
-    "hint_help": "Chaque espace possède ses propres signets. Dans la vue des signets de la barre latérale, vos signets sont classés par Espace.",
+    "label": "Gérer les signets de l’espace",
+    "hint_help": "Chaque espace possède ses propres signets. Dans la vue des signets de la barre latérale, vos signets sont classés par espace.",
     "pick_label": "Espace dont les signets sont affichés"
   },
   "none": "Aucun signet",
@@ -13,7 +13,7 @@
     "hint_one": "{count} onglet épinglé dans {space}. Copier le garde épinglé, Déplacer le ferme.",
     "hint_many": "{count} onglets épinglés dans {space}. Copier les garde épinglés, Déplacer les ferme.",
     "hint_other": "{count} onglets épinglés dans {space}. Copier les garde épinglés, Déplacer les ferme.",
-    "hint_help": "Lorsque vous déplacez un onglet dans la barre latérale, il devient automatiquement un signet stocké dans l’archive. Les dossiers d’onglets épinglés deviennent des dossiers de signets, tandis que les dossiers intelligents sont ignorés. Un onglet déjà présent dans les signets ne sera pas ajouté à nouveau.",
+    "hint_help": "Un onglet déplacé devient alors un signet et reste dans l’archive. Les dossiers d’onglets épinglés deviennent des dossiers de signets, tandis que les dossiers intelligents sont ignorés. Un onglet déjà présent dans les signets ne sera pas ajouté à nouveau.",
     "none": "{space} n’a aucun onglet épinglé.",
     "move": "Déplacer…",
     "move_confirm": "Cliquez à nouveau pour déplacer",

@@ -1,7 +1,7 @@
 {
   "profile": {
     "label": "Profil",
-    "hint": "Chaque profil a ses propres extensions, avec leurs propres données. Tout ce qui suit concerne le profil choisi ici :"
+    "hint": "Chaque profil a ses propres extensions, avec leurs propres données. Tout ce qui suit concerne le profil choisi ici :"
   },
   "list": {
     "label": "Vos extensions",

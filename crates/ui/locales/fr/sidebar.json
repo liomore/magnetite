@@ -10,7 +10,7 @@
     "full_screen": "Plein écran"
   },
   "peek": {
-    "label": "Aperçu",
+    "label": "Aperçu (Peek)",
     "keep": "Garder",
     "keep_as_tab": "Garder comme onglet",
     "open_in_split": "Ouvrir en vue partagée"
@@ -65,7 +65,7 @@
     "smart_folder": "Nouveau dossier intelligent",
     "split": "Nouvelle vue partagée",
     "private_tab": "Nouvel onglet privé",
-    "isolated_tab": "Nouvel onglet isolé"
+    "isolated_tab": "Nouvel onglet en mode isolé"
   },
   "tab_menu": {
     "reload": "Recharger",
@@ -83,7 +83,7 @@
     "collapse_branch": "Replier la branche",
     "expand_branch": "Déplier la branche",
     "preserve_data": "Conserver les données",
-    "preserve_data_hint": "Conserver les connexions et les données de site de cet onglet isolé après sa fermeture et après un redémarrage. Désactivé : elles sont supprimées avec l’onglet.",
+    "preserve_data_hint": "Conserver les comptes connectés et les données de site de cet onglet en mode isolé après sa fermeture et après un redémarrage. Désactivé : ils sont supprimés avec l’onglet.",
     "open_as_panel": "Ouvrir comme panneau",
     "mobile_view": "Affichage mobile",
     "open_in_split": "Ouvrir en vue partagée",
@@ -173,8 +173,8 @@
     "share_instead": "Partager cet onglet à la place",
     "archive": "Archiver",
     "unload": "Décharger la page : l’onglet reste",
-    "isolated_forgotten": "Onglet isolé : ses propres cookies et stockage, partagés avec aucun autre onglet et oubliés à sa fermeture",
-    "isolated_kept": "Onglet isolé : ses propres cookies et stockage, partagés avec aucun autre onglet et conservés",
+    "isolated_forgotten": "Onglet en mode isolé : ses propres cookies et son propre stockage, non partagés avec les autres onglets et effacés à sa fermeture",
+    "isolated_kept": "Onglet en mode isolé : ses propres cookies et son propre stockage, non partagés avec les autres onglets et conservés",
     "other_profile": "Utilise le profil {name}, et non celui de cet espace"
   },
   "favorites": {

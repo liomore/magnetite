@@ -30,11 +30,11 @@
   "sections": {
     "general": {
       "label": "Général",
-      "intro": "Les fenêtres, la barre de commandes et le premier démarrage. Aucun compte n’est nécessaire."
+      "intro": "Configurez les fenêtres, la barre de commandes et le premier démarrage. Aucun compte n’est nécessaire."
     },
     "appearance": {
       "label": "Apparence",
-      "intro": "L’apparence de la barre latérale et des pages propres à Magnetite. Les pages web gardent leur propre style ; seul le mode de couleur les atteint."
+      "intro": "L’apparence de la barre latérale et des pages propres à Magnetite. Les pages web gardent leur propre style ; seul le mode de couleur s’y applique."
     },
     "shortcuts": {
       "label": "Raccourcis",
@@ -42,19 +42,19 @@
     },
     "tabs": {
       "label": "Onglets et archive",
-      "intro": "Un onglet fermé va dans l’archive, et les onglets du jour que vous n’utilisez plus y sont déplacés automatiquement. Vous pouvez le rouvrir tant que l’archive le conserve."
+      "intro": "Un onglet fermé va dans l’archive, et les onglets du jour que vous n’utilisez plus y sont déplacés automatiquement. Vous pouvez les rouvrir tant que l’archive les conserve."
     },
     "links": {
       "label": "Liens",
-      "intro": "Ce qui arrive à un lien cliqué dans une autre application, à un lien qu’une page ouvre dans un nouvel onglet, et aux traqueurs des liens que vous ouvrez ou copiez."
+      "intro": "Définissez comment s’ouvrent les liens cliqués depuis d’autres applications ou depuis une page web, et nettoyez les traqueurs des liens que vous ouvrez ou copiez."
     },
     "search": {
       "label": "Recherche",
-      "intro": "Utilisée quand ce que vous saisissez dans la barre de commandes n’est pas une adresse web. Un mot-clé suivi d’une espace recherche sur un seul site."
+      "intro": "Utilisée quand ce que vous saisissez dans la barre de commandes n’est pas une adresse web. Un mot-clé suivi d’un espace recherche sur un seul site."
     },
     "adblock": {
       "label": "Blocage de contenu",
-      "intro": "Magnetite peut bloquer les publicités et les traqueurs avant leur chargement, avec les listes de filtres de votre choix. Désactivé tant que vous ne l’activez pas."
+      "intro": "Magnetite peut bloquer les publicités et les traqueurs avant leur chargement, avec les listes de filtrage de votre choix. Désactivé tant que vous ne l’activez pas."
     },
     "video": {
       "label": "Vidéo protégée",
@@ -76,18 +76,18 @@
     },
     "spaces": {
       "label": "Espaces",
-      "intro": "Organisez votre navigation en ensembles distincts d’onglets et de signets, chacun avec son propre profil ou partageant ses données avec un autre. L’espace privé ne conserve rien : ses onglets, connexions et historique disparaissent à sa fermeture.",
-      "intro_help": "Les espaces permettent d’organiser votre navigation en ensembles distincts d’onglets et de signets. Chaque espace est associé à un profil, qui sépare davantage les données que Magnetite garde de votre activité et facilite leur gestion. Pour naviguer sans laisser de traces, ouvrez l’espace privé : rien n’en est enregistré ni synchronisé, son historique n’est pas conservé, et ses onglets, connexions, cookies et données de site sont effacés à sa fermeture ou quand vous quittez Magnetite. Les sites web peuvent tout de même enregistrer ce que vous y faites."
+      "intro": "Organisez votre navigation en ensembles distincts d’onglets et de signets, chacun avec son propre profil ou partageant ses données avec un autre. L’espace privé ne conserve rien : ses onglets, comptes connectés et historique disparaissent à sa fermeture.",
+      "intro_help": "Les espaces permettent d’organiser votre navigation en ensembles distincts d’onglets et de signets. Chaque espace est associé à un profil, qui sépare davantage les données que Magnetite garde de votre activité et facilite leur gestion. Pour naviguer sans laisser de traces, ouvrez l’espace privé : rien n’en est enregistré ni synchronisé, son historique n’est pas conservé, et ses onglets, comptes connectés, cookies et données de site sont effacés à sa fermeture ou quand vous quittez Magnetite. Les sites web peuvent tout de même enregistrer ce que vous y faites."
     },
     "profiles": {
       "label": "Profils",
       "intro": "Créez plusieurs profils pour séparer les sites web et les extensions, ou pour éviter qu’un même site ou une même extension sache que vous êtes déjà connecté avec un autre compte.",
-      "intro_help": "Les profils isolent votre activité de navigation : vos connexions aux sites web, les extensions installées, et les cookies ou autres données que les sites demandent à stocker. Avec plusieurs profils, vous pouvez vous connecter à un même site avec des identifiants différents, empêcher certaines méthodes de pistage et réserver des extensions aux espaces ou favoris concernés. L’association des espaces et favoris aux profils vous appartient."
+      "intro_help": "Les profils isolent votre activité de navigation : vos comptes connectés, les extensions installées, et les cookies ou autres données que les sites demandent à stocker. Avec plusieurs profils, vous pouvez vous connecter à un même site avec des identifiants différents, empêcher certaines méthodes de pistage et réserver des extensions aux espaces ou favoris concernés. L’association des espaces et favoris aux profils vous appartient."
     },
     "favorites": {
       "label": "Favoris",
       "intro": "Placez vos sites les plus fréquentés en haut de la barre latérale, indépendamment de l’espace affiché ou en lien avec lui, avec le même profil ou un profil distinct.",
-      "intro_help": "Les favoris sont comme des espaces sans l’espace, dédiés à un site web précis et affichés en haut de la barre latérale. Chacun peut avoir son propre profil ou en partager un avec d’autres favoris et espaces, ce qui permet de garder dans un favori des connexions et une activité distinctes de celles du même site ailleurs.\n\nVous choisissez quels favoris s’affichent avec chaque espace, indépendamment des profils. La couleur d’un favori indique son profil et se change en attribuant une autre couleur au profil."
+      "intro_help": "Les favoris sont des raccourcis dédiés à un site précis, épinglés en haut de la barre latérale. Chacun peut avoir son propre profil ou en partager un avec d’autres favoris et espaces, ce qui permet de garder dans un favori des comptes connectés et une activité distincts de ceux du même site ailleurs.\n\nVous choisissez quels favoris s’affichent avec chaque espace, indépendamment des profils. La couleur d’un favori indique son profil et se change en attribuant une autre couleur au profil."
     },
     "bookmarks": {
       "label": "Signets",
@@ -96,11 +96,11 @@
     },
     "smart": {
       "label": "Dossiers intelligents",
-      "intro": "Des dossiers qui se remplissent avec vos pull requests ou tickets. Magnetite interroge le service depuis cet ordinateur ; les jetons restent ici et ne sont jamais synchronisés."
+      "intro": "Des dossiers qui se remplissent avec vos pull requests, issues ou tickets. Magnetite interroge le service depuis cet ordinateur ; les jetons restent ici et ne sont jamais synchronisés."
     },
     "sync": {
       "label": "Synchronisation",
-      "intro": "Synchronisation facultative et sans connaissance de vos données entre vos appareils, via le serveur gratuit de Magnetite ou le vôtre. Sans compte : un code de 24 mots est la seule clé."
+      "intro": "Synchronisation facultative et chiffrée de bout en bout (zero-knowledge) entre vos appareils, via le serveur gratuit de Magnetite ou le vôtre. Sans compte : un code de 24 mots est la seule clé."
     },
     "extensions": {
       "label": "Extensions",
@@ -183,7 +183,7 @@
       "web": {
         "label": "Langues demandées aux sites web",
         "hint": "Codes de langue par ordre de préférence : de, en-US, en. Vide : les langues de votre système.",
-        "hint_help": "Un site web disponible en plusieurs langues peut choisir d’après elles. Un changement prend effet au prochain démarrage de Magnetite.",
+        "hint_help": "Un site multilingue peut s’appuyer sur cet ordre pour choisir sa langue d’affichage. Un changement prend effet au prochain démarrage de Magnetite.",
         "not_codes_one": "Non enregistré : {codes} n’est pas un code de langue.",
         "not_codes_many": "Non enregistré : {codes} ne sont pas des codes de langue.",
         "not_codes_other": "Non enregistré : {codes} ne sont pas des codes de langue.",
@@ -216,16 +216,16 @@
         "hint": "Les liens de Mail, Slack et d’autres applications, quand Magnetite est votre navigateur par défaut. Un nouvel onglet s’ouvre dans l’espace affiché, sauf si une règle ci-dessous en désigne un autre.",
         "mini": "une mini-fenêtre",
         "tab": "un nouvel onglet",
-        "peek": "une fenêtre d’aperçu"
+        "peek": "une fenêtre d’aperçu (Peek)"
       },
       "rules": {
         "label": "Les liens vers ces sites s’ouvrent dans leur propre espace ou onglet",
-        "hint": "Un lien d’une autre application vers un site de cette liste reçoit le profil de son espace, ou un profil isolé, et s’ouvre comme indiqué ci-dessus : un nouvel onglet s’ouvre dans l’espace de la règle, un onglet isolé dans l’espace affiché.",
-        "hint_help": "Une mini-fenêtre ouverte pour un espace propose « Ouvrir dans » cet espace. Une règle d’onglet isolé vaut aussi pour les liens cliqués dans les pages, sauf si la page est déjà sur ce site. Un site vaut aussi pour ses sous-domaines ; github.com/acme ne désigne que cette partie de GitHub. La règle la plus précise l’emporte. Sans règle, un lien d’une autre application vers le site d’un favori dont aucun espace n’utilise le profil s’ouvre dans ce profil.",
+        "hint": "Un lien d’une autre application vers un site de cette liste reçoit le profil de son espace, ou un profil isolé, et s’ouvre comme indiqué ci-dessus : un nouvel onglet s’ouvre dans l’espace de la règle, un onglet en mode isolé dans l’espace affiché.",
+        "hint_help": "Une mini-fenêtre ouverte pour un espace propose « Ouvrir dans » cet espace. Une règle d’onglet en mode isolé s’applique aussi aux liens cliqués dans les pages, sauf si la page est déjà sur ce site. Un site s’applique aussi à ses sous-domaines ; github.com/acme ne désigne que cette partie de GitHub. La règle la plus précise l’emporte. Sans règle, un lien d’une autre application vers le site d’un favori dont aucun espace n’utilise le profil s’ouvre dans ce profil.",
         "site": "Site",
         "opens_in": "s’ouvre dans",
         "choose_space": "un espace…",
-        "isolated": "un onglet isolé",
+        "isolated": "un onglet en mode isolé",
         "space_for": "Où s’ouvrent les liens vers {site}",
         "this_site": "ce site",
         "remove": "Supprimer la règle pour {site}",
@@ -233,7 +233,7 @@
         "no_site": "Indiquez un site, comme github.com ou github.com/acme.",
         "taken": "Une autre règle porte déjà sur ce site.",
         "space_gone": "Choisissez un espace ; celui de cette règle n’existe plus.",
-        "max": "Pas plus de {max} règles sont conservées.",
+        "max": "Au maximum {max} règles sont conservées.",
         "add": "Ajouter une règle"
       }
     },
@@ -290,12 +290,12 @@
         "forever": "Indéfiniment"
       },
       "unload_after": {
-        "label": "Suspendre les onglets inactifs après",
-        "hint": "Les onglets suspendus gardent leur place et se rechargent à l’ouverture. C’est ce qui permet d’avoir des centaines d’onglets à moindre coût."
+        "label": "Décharger automatiquement les onglets inactifs après",
+        "hint": "Les onglets déchargés gardent leur place et se rechargent à l’ouverture. Ce déchargement automatique permet de garder des centaines d’onglets ouverts sans alourdir la mémoire."
       },
       "unload_first": {
         "label": "Décharger les onglets du jour avant de les archiver",
-        "hint": "Le bouton d’un onglet du jour chargé devient un signe moins, comme sur un onglet épinglé : il décharge la page et l’onglet reste. Un clic du milieu fait de même. Une fois déchargé, son bouton d’archive l’archive. Désactivé : un seul clic archive."
+        "hint": "Le bouton d’un onglet du jour chargé devient un signe moins, comme sur un onglet épinglé : il décharge la page tout en gardant l’onglet. Un clic du milieu fait de même. Une fois la page déchargée, un second clic sur le bouton permet d’archiver l’onglet. Désactivé : un seul clic archive."
       },
       "load_pinned": {
         "label": "Charger les onglets épinglés au démarrage",
@@ -366,7 +366,7 @@
     },
     "sites": {
       "label": "Recherche sur un site",
-      "hint": "Saisissez un mot-clé et une espace (ou Tab) dans la barre de commandes, puis votre recherche : « gh rust » cherche sur GitHub. Placez <code>%s</code> à l’endroit de la requête.",
+      "hint": "Saisissez un mot-clé et un espace (ou Tab) dans la barre de commandes, puis votre recherche : « gh rust » cherche sur GitHub. Placez <code>%s</code> à l’endroit de la requête.",
       "keyword_placeholder": "mot-clé",
       "keyword": "Mot-clé",
       "name": "Nom",
@@ -392,7 +392,7 @@
       "title": "Extensions non empaquetées",
       "keep": {
         "label": "Garder les extensions non empaquetées actives quand le mode développeur est désactivé",
-        "hint": "Les extensions non empaquetées restent actives même sans le mode développeur, y compris celle qu’un autre programme aurait placée dans votre profil. S’applique après le redémarrage de Magnetite.",
+        "hint": "Les extensions non empaquetées restent actives même sans le mode développeur, y compris celles qu’un autre programme aurait placées dans votre profil. S’applique après le redémarrage de Magnetite.",
         "hint_help": "Les extensions Manifest V2 ne peuvent être chargées que non empaquetées, et Chromium désactive ces extensions quand le mode développeur est désactivé."
       }
     }
@@ -407,12 +407,12 @@
     },
     "bar": {
       "label": "Barre de développement pour les pages locales",
-      "hint": "Une page servie par cet ordinateur (localhost, 127.0.0.1) reçoit une ligne d’outils de développement sous son adresse.",
+      "hint": "Une page servie par cet ordinateur (localhost, 127.0.0.1) affiche une barre d’outils de développement sous son adresse.",
       "hint_help": "Cette ligne affiche le projet et les erreurs de console, avec la console, le sélecteur d’élément, le panneau réseau et une réinitialisation à portée de clic."
     },
     "hosts": {
       "label": "Également locaux",
-      "hint": "Hôtes qui reçoivent aussi la barre de développement, un par ligne : staging.example.org, ou *.test pour tous les noms qui en dépendent. La réinitialisation n’efface jamais leurs données par un raccourci clavier."
+      "hint": "Hôtes qui affichent aussi la barre de développement, un par ligne : staging.example.org, ou *.test pour tous les noms qui en dépendent. La réinitialisation n’efface jamais leurs données par un raccourci clavier."
     }
   },
   "data": {
@@ -449,7 +449,7 @@
     },
     "tracking": {
       "title": "Pistage entre sites",
-      "hint": "Toujours activé : ce qu’un site intégré dans un autre stocke, hors cookies, est conservé séparément pour chaque site visité, tout comme le cache et les connexions réseau.",
+      "hint": "Toujours activé : les données stockées par un contenu intégré (hors cookies), le cache et les connexions réseau sont cloisonnés pour chaque site visité.",
       "third_party_cookies": {
         "label": "Bloquer les cookies tiers",
         "hint": "Les parties d’une page provenant d’un autre site, comme les publicités et les boutons de partage, n’obtiennent aucun cookie partageable entre sites web.",
@@ -488,8 +488,8 @@
         "what": "votre serveur de synchronisation et les serveurs de vos dossiers intelligents."
       },
       "filter_lists": {
-        "name": "Les éditeurs de listes de filtres",
-        "what": "pour les listes de blocage choisies, tous les quatre jours."
+        "name": "Les éditeurs de listes de filtrage",
+        "what": "pour les listes de filtrage choisies, tous les quatre jours."
       },
       "github": {
         "what": "pour la recherche de mises à jour, au démarrage et toutes les cinq heures, sauf si elle est désactivée dans À propos. Pas quand les paquets de votre système fournissent les mises à jour."
@@ -500,7 +500,7 @@
       },
       "password_check": {
         "name": "La vérification des mots de passe de Google",
-        "what": "uniquement si « Signaler les mots de passe issus de fuites de données » est activé : un fragment chiffré d’un mot de passe avec lequel vous vous connectez."
+        "what": "uniquement si « Recevoir une notification si les mots de passe sont présents dans une fuite de données » est activé : seul un fragment chiffré du mot de passe saisi lors de la connexion est envoyé."
       }
     },
     "computer": {
@@ -573,7 +573,7 @@
       },
       "strength": {
         "label": "Intensité de la couleur",
-        "hint": "La place que prend la couleur de l’espace dans la fenêtre."
+        "hint": "L’intensité de la couleur de l’espace dans la fenêtre."
       },
       "background": {
         "label": "Arrière-plan",
@@ -603,7 +603,7 @@
     },
     "layout": {
       "label": "Disposition",
-      "hint": "Où se trouvent Précédent, Suivant, l’adresse et les extensions : en haut de la barre latérale, ou dans une barre en travers de la fenêtre. Avec cette barre, la barre latérale peut aussi être placée à droite.",
+      "hint": "Où se trouvent Précédent, Suivant, l’adresse et les extensions : en haut de la barre latérale, ou dans une barre en haut de la fenêtre. Avec cette barre, la barre latérale peut aussi être placée à droite.",
       "sidebar": "Barre latérale",
       "top_bar": "Barre supérieure",
       "top_bar_right": "Barre supérieure, barre latérale à droite"
@@ -704,14 +704,14 @@
     },
     "actions": {
       "new_tab": "Nouvel onglet, recherche, commandes",
-      "new_isolated_tab": "Nouvel onglet isolé",
+      "new_isolated_tab": "Nouvel onglet en mode isolé",
       "focus_address": "Modifier l’adresse",
       "close_tab": "Fermer l’onglet (il va dans l’archive)",
       "reopen_closed": "Rouvrir le dernier onglet fermé",
       "next_tab": "Onglet suivant",
       "prev_tab": "Onglet précédent",
       "toggle_pin": "Épingler ou désépingler l’onglet",
-      "toggle_tree": "Liens de l’onglet en arborescence, ou non",
+      "toggle_tree": "Activer ou désactiver les liens en arborescence",
       "new_split": "Vue partagée",
       "new_window": "Nouvelle fenêtre",
       "close_window": "Fermer la fenêtre",

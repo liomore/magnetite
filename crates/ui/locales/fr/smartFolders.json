@@ -3,7 +3,7 @@
     "pull_requests": "Les miennes et les relectures demandées",
     "review_requests": "Relectures demandées",
     "my_pull_requests": "Les miennes",
-    "assigned_issues": "Tickets qui me sont assignés"
+    "assigned_issues": "Issues qui me sont assignées"
   },
   "folders": {
     "label": "Dossiers",

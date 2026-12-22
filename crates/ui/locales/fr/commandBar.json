@@ -17,14 +17,14 @@
     "chip_title": "Recherche sur {site} ; Retour arrière pour revenir",
     "result": "Rechercher « {query} » sur {site}",
     "idle": "Saisissez votre recherche sur {site}",
-    "example": "{keyword} suivi d’une espace recherche sur {site}"
+    "example": "{keyword} suivi d’un espace pour rechercher sur {site}"
   },
   "results": {
     "open_address": "Ouvrir {address}",
     "search_for": "Rechercher « {query} »",
     "create_space": "Créer l’espace « {name} »",
     "create_space_unnamed": "Créer un espace",
-    "create_profile_favorite": "Créer le profil « {name} » et l’utiliser pour ce signet",
+    "create_profile_favorite": "Créer le profil « {name} » et l’utiliser pour ce favori",
     "create_profile_space": "Créer le profil « {name} » et l’utiliser pour cet espace",
     "name_profile": "Nommez le profil",
     "archived": "Archivé · {address}"
@@ -39,10 +39,10 @@
   },
   "local_servers_keywords": "localhost, serveurs, ports",
   "hints": {
-    "idle": "Cherchez parmis les onglets, les signets, les pages visitées et les commandes",
-    "idle_quick": "Cherchez parmis les signets et les pages visitées",
+    "idle": "Cherchez parmi les onglets, les signets, les pages visitées et les commandes",
+    "idle_quick": "Cherchez parmi les signets et les pages visitées",
     "open_mini": "Ouvrir dans une mini-fenêtre",
-    "open_isolated": "Ouvrir dans un onglet isolé",
+    "open_isolated": "Ouvrir dans un onglet en mode isolé",
     "open_here": "Ouvrir dans cet onglet",
     "open_split": "Ouvrir dans la vue partagée",
     "open_new_tab": "Ouvrir dans un nouvel onglet",
@@ -50,7 +50,7 @@
     "run": "Exécuter",
     "add_to_split": "Ajouter à la vue partagée",
     "go_to_tab": "Aller à l’onglet",
-    "peek": "Aperçu",
+    "peek": "Aperçu (Peek)",
     "new_tab": "Nouvel onglet",
     "all_results": "Tous les résultats"
   },
@@ -68,7 +68,7 @@
       "keywords": "privé, incognito, anonyme, espace"
     },
     "isolated_tab": {
-      "title": "Nouvel onglet isolé",
+      "title": "Nouvel onglet en mode isolé",
       "keywords": "isolé, isolation, conteneur, séparé, cookies, compte, onglet"
     },
     "new_folder": {
@@ -133,19 +133,19 @@
     },
     "split_right": {
       "title": "Ajouter une vue à droite…",
-      "keywords": "partager, vue, droite, côté, split, côté"
+      "keywords": "partager, vue, droite, côté, split"
     },
     "split_left": {
       "title": "Ajouter une vue à gauche…",
-      "keywords": "partager, vue, gauche, côté, split, côté"
+      "keywords": "partager, vue, gauche, côté, split"
     },
     "split_top": {
       "title": "Ajouter une vue en haut…",
-      "keywords": "partager, vue, haut, dessus, split, côté"
+      "keywords": "partager, vue, haut, dessus, split"
     },
     "split_bottom": {
       "title": "Ajouter une vue en bas…",
-      "keywords": "partager, vue, bas, dessous, split, côté"
+      "keywords": "partager, vue, bas, dessous, split"
     },
     "split_even": {
       "title": "Égaliser la taille des vues",
@@ -216,12 +216,12 @@
       "keywords": "cache, désactiver, émuler"
     },
     "dev_responsive": {
-      "title": "Vue adaptative partagée (afficher la page en version téléphone à côté de la version bureau)",
+      "title": "Vue responsive partagée (afficher la page en version téléphone à côté de la version bureau)",
       "keywords": "adaptatif, responsive, téléphone, mobile, côté, viewport, breakpoint"
     },
     "dev_capture_set": {
       "title": "Série de captures (clair et sombre en trois tailles)",
-      "keywords": "capture, écran, série, clair, sombre, tailles, largeurs, adaptatif"
+      "keywords": "capture, écran, série, clair, sombre, tailles, largeurs, responsive, adaptatif"
     },
     "dev_record": {
       "title": "Enregistrer la page en vidéo (ou arrêter l’enregistrement)",

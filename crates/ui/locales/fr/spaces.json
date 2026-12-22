@@ -34,21 +34,21 @@
       "icon_hint": "S’affiche sur le bouton de l’espace dans la barre latérale.",
       "icons": "Icônes",
       "own_icon": "Votre propre icône",
-      "own_icon_hint": "Une image, par exemple un PNG ou un SVG, à la place des icônes ci-dessus. Elle est synchronisée avec l’espace et reste donc petite."
+      "own_icon_hint": "Une image, par exemple un PNG ou un SVG, à la place des icônes ci-dessus. Elle est synchronisée avec l’espace et est donc redimensionnée en petit format."
     },
     "look": "Apparence",
     "profile": {
       "title": "Profil",
-      "hint": "Un profil est un ensemble de connexions distinct : cookies, données de sites et extensions. Les espaces d’un même profil sont connectés aux mêmes comptes.",
+      "hint": "Un profil isole vos sessions de navigation : comptes connectés, cookies, données de sites et extensions. Les espaces d’un même profil partagent les mêmes comptes.",
       "uses": "Cet espace utilise",
-      "shared": "Partagé avec {spaces}. En changer recharge les pages de cet espace, avec les connexions de l’autre profil.",
-      "change": "En changer recharge les pages de cet espace, avec les connexions de l’autre profil."
+      "shared": "Partagé avec {spaces}. Changer de profil recharge les pages de cet espace avec les comptes et données du nouveau profil.",
+      "change": "Changer de profil recharge les pages de cet espace avec les comptes et données du nouveau profil."
     },
     "tidying": {
       "title": "Rangement",
       "archive_after": "Archiver les onglets du jour après",
       "same": "Par défaut ({time})",
-      "same_hint": "Suit <setting:archive_after>Onglets et archive</setting>, la durée de tous les espaces qui n’ont pas la leur.",
+      "same_hint": "Utilise la durée par défaut définie dans <setting:archive_after>Onglets et archive</setting>.",
       "own_hint": "La durée propre à cet espace, à la place de celle de <setting:archive_after>Onglets et archive</setting>."
     },
     "bookmarks": {
@@ -57,20 +57,20 @@
       "count_one": "{count} signet",
       "count_many": "{count} signets",
       "count_other": "{count} signets",
-      "hint": "Ajouter les onglets épinglés de cet espace aux signets, les supprimer, les importer et les exporter se fait dans Signets.",
+      "hint": "Vous pouvez ajouter les onglets épinglés de cet espace aux signets, les supprimer, les importer ou les exporter depuis la section Signets.",
       "open": "Ouvrir Signets"
     },
     "device": {
       "title": "Sur cet appareil",
       "only": "Uniquement sur cet appareil",
-      "only_hint": "Non synchronisé : l’espace reste ici, et les appareils qui le synchronisent encore le perdent à leur prochaine synchronisation.",
+      "only_hint": "Non synchronisé : cet espace reste uniquement sur cet appareil et disparaîtra de vos autres appareils lors de leur prochaine synchronisation.",
       "only_switch": "Garder {name} uniquement sur cet appareil",
       "keys": "Touches",
       "keys_set": "{keys} mène directement à cet espace.",
       "keys_none": "Aucune touche ne mène directement à cet espace.",
       "keys_change": "Modifier dans Raccourcis",
       "links": "Liens d’autres applications",
-      "links_set": "Les liens vers {sites} appartiennent à cet espace.",
+      "links_set": "Les liens vers {sites} s’ouvrent dans cet espace.",
       "links_none": "Aucun lien de site n’est envoyé vers cet espace.",
       "links_change": "Modifier dans Liens"
     },
@@ -165,7 +165,7 @@
     "new": {
       "label": "Créer un nouveau favori",
       "hint": "Indiquez l’URL du site ou de la page à mettre en favori, un nom si vous le souhaitez, et le profil où stocker ses données, ou « Privé » pour un favori qui disparaît avec ses données quand vous quittez Magnetite.",
-      "hint_help": "Un nouveau favori est ajouté à la fin de la liste, qui détermine sa position dans la barre latérale ; réorganisez la liste pour changer sa position. Par défaut, il porte le nom de domaine du site et s’affiche dans tous les espaces ; le nom et l’affichage peuvent être modifiés après sa création. Le profil choisi détermine les données, dont les identifiants enregistrés, auxquelles le site ou la page aura accès. Avec le profil « Privé », son historique n’est pas enregistré et le favori reste sur cet appareil ; quand vous quittez Magnetite, il disparaît avec ses connexions, cookies et données de site.",
+      "hint_help": "Un nouveau favori est ajouté à la fin de la liste, qui détermine sa position dans la barre latérale ; réorganisez la liste pour changer sa position. Par défaut, il porte le nom de domaine du site et s’affiche dans tous les espaces ; le nom et l’affichage peuvent être modifiés après sa création. Le profil choisi détermine les données, dont les identifiants enregistrés, auxquelles le site ou la page aura accès. Avec le profil « Privé », son historique n’est pas enregistré et le favori reste sur cet appareil ; quand vous quittez Magnetite, il disparaît avec ses comptes connectés, cookies et données de site.",
       "name": "Nom (facultatif)",
       "name_label": "Un nom pour ce nouveau favori ; sans nom, il porte celui de son site",
       "address_label": "L’adresse de ce nouveau favori",
@@ -181,15 +181,15 @@
       "where": "Où il s’affiche",
       "shows": "Affiché avec",
       "shows_hint": "Tous les espaces, ou seulement ceux choisis ici.",
-      "profile_hint": "Sa page utilise les connexions de ce profil, quel que soit l’espace affiché.",
+      "profile_hint": "Ce favori utilise les comptes et données de ce profil, quel que soit l’espace affiché.",
       "remove": "Supprimer ce favori",
       "address_hint": "L’URL utilisée au premier chargement et lorsque vous y revenez après avoir navigué ailleurs.",
       "address_label": "L’URL du favori {name}",
       "address_discard": "Abandonner",
       "address_discard_title": "Rétablit l’adresse enregistrée (Échap)",
       "address_save_title": "Enregistre la nouvelle adresse (Entrée)",
-      "only_hint": "Non synchronisé : le favori reste ici, et les appareils qui le synchronisent encore le perdent à leur prochaine synchronisation. S’il a son propre profil, il y reste jusqu’à ce que vous l’y supprimiez.",
-      "only_hint_profile": "Non synchronisé : son profil reste sur cet appareil avec un espace gardé ici.",
+      "only_hint": "Non synchronisé : ce favori reste uniquement sur cet appareil et disparaîtra de vos autres appareils lors de leur prochaine synchronisation. S’il dispose de son propre profil, il restera sur les autres appareils jusqu’à ce que vous l’y supprimiez.",
+      "only_hint_profile": "Non synchronisé : son profil reste uniquement sur cet appareil, car il est utilisé par un espace non synchronisé.",
       "only_hint_private": "Non synchronisé : un favori privé n’est conservé que jusqu’à la fermeture de Magnetite."
     },
     "columns": {

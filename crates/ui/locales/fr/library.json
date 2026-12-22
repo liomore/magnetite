@@ -22,7 +22,7 @@
     "title": "Signets",
     "add": "Ajouter la page affichée aux signets",
     "search": "Rechercher dans les signets",
-    "empty": "Aucun signet pour l’instant. Faites un clic droit sur un onglet et choisissez « {item} », ou importez-les d’un autre navigateur dans les Réglages.",
+    "empty": "Aucun signet pour l’instant. Faites un clic droit sur un onglet et choisissez « {item} », ou importez-les depuis un autre navigateur dans les Réglages.",
     "no_match": "Aucun signet correspondant.",
     "new_folder": "Nouveau dossier",
     "open_in": "Ouvrir dans {space}",
@@ -38,7 +38,7 @@
   },
   "downloads": {
     "title": "Téléchargements",
-    "clear_title": "Retirer de la liste les téléchargements terminés et échoués (les fichiers sont conservés)",
+    "clear_title": "Retirer de la liste les téléchargements terminés ou ayant échoué (les fichiers sont conservés)",
     "all": "Tous les téléchargements…",
     "all_title": "La liste complète sur une page, avec recherche",
     "search": "Rechercher dans les téléchargements",

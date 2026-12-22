@@ -5,7 +5,7 @@
     "name": "Nom",
     "icon": {
       "label": "Icône",
-      "hint": "Ou choisissez votre propre image, au format PNG ou SVG. Elle est synchronisée avec l’espace, et restera de taille réduite."
+      "hint": "Ou choisissez votre propre image, au format PNG ou SVG. Elle est synchronisée avec l’espace et est donc redimensionnée en petit format."
     },
     "colour": "Couleur",
     "strength": {
@@ -14,12 +14,12 @@
     },
     "background": {
       "label": "Arrière-plan",
-      "hint": "Choisissez un effet qui affectera la couleur de votre fenêtre, ou bien choisissez une image qui sera affichée en arrière-plan, derrière la couleur, dans la barre latérale.",
+      "hint": "Appliquez un effet à partir de la couleur de l’espace sur la fenêtre, ou choisissez une image de fond pour la barre latérale.",
       "picture": "Image"
     },
     "empty_window": {
       "label": "Fenêtre vide",
-      "hint": "Lorsqu'aucun onglet est ouvert, vous pouvez choisir une image à afficher en fond, à la place d'une fenêtre vide."
+      "hint": "Lorsqu’aucun onglet n’est ouvert, vous pouvez choisir une image à afficher en fond, à la place d’une fenêtre vide."
     },
     "all_settings": "Tous les réglages…"
   },
@@ -30,7 +30,7 @@
       "new": "Nouveau dossier intelligent"
     },
     "updated": "Dernière mise à jour : {when}",
-    "intro": "Constitué à partir de {service} et reste à jour.",
+    "intro": "Se remplit depuis {service} et reste à jour.",
     "default_name": {
       "github": "Pull requests",
       "gitlab": "Merge requests",
@@ -50,7 +50,7 @@
     },
     "group": {
       "label": "Groupe",
-      "hint": "Facultatif : uniquement cette branche et ses sous-branches, par ex. acme/platform."
+      "hint": "Facultatif : uniquement ce groupe et ses sous-groupes, par ex. acme/platform."
     },
     "address": {
       "label": "Adresse",
@@ -71,13 +71,13 @@
         "pull_requests": "Mes pull requests + les relectures demandées",
         "review_requests": "Relectures demandées",
         "my_pull_requests": "Mes pull requests",
-        "assigned_issues": "Issues qui me sont assignés"
+        "assigned_issues": "Issues qui me sont assignées"
       },
       "gitlab": {
         "pull_requests": "Mes merge requests + les relectures demandées",
         "review_requests": "Relectures demandées",
         "my_pull_requests": "Mes merge requests",
-        "assigned_issues": "Issues qui me sont assignés"
+        "assigned_issues": "Issues qui me sont assignées"
       }
     },
     "account": {
@@ -113,8 +113,8 @@
       "cloud_hint": "Votre e-mail Atlassian et un jeton d’API.",
       "create": "Créer un jeton",
       "hint": {
-        "github": "Un accès en lecture aux pull requests et aux tickets suffit.",
-        "gitlab": "Un jeton d’accès personnel avec la portée read_api.",
+        "github": "Un accès en lecture aux pull requests et aux issues suffit.",
+        "gitlab": "Un jeton d’accès personnel avec le scope read_api.",
         "jira": "Un jeton d’accès personnel (Profil → Jetons d’accès personnels).",
         "youtrack": "Profil → Sécurité du compte → Nouveau jeton, scope YouTrack."
       }

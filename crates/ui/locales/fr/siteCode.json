@@ -13,7 +13,7 @@
   "remove_this": "Retirer le code pour ce site",
   "not_saved": "Non enregistré : {reason}",
   "intro": "CSS et JavaScript pour les pages d’un site. Ce code peut lire et modifier tout le contenu de la page : n’ajoutez que du code que vous comprenez.",
-  "intro_help": "Le CSS s’applique aux pages ouvertes du site dès son enregistrement ; le JavaScript s’exécute à chaque chargement d’une de ses pages. Un site vaut aussi pour ses sous-domaines. Le code reste sur cet ordinateur.",
-  "full": "Pas plus de {max} sites sont conservés.",
+  "intro_help": "Le CSS s’applique aux pages ouvertes du site dès son enregistrement ; le JavaScript s’exécute à chaque chargement d’une de ses pages. Les règles d’un site s’appliquent aussi à ses sous-domaines. Le code reste sur cet ordinateur.",
+  "full": "Vous pouvez enregistrer jusqu’à {max} sites.",
   "add": "Ajouter un site"
 }

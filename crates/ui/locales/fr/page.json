@@ -5,7 +5,7 @@
     "back": "Précédent ({keys})",
     "forward": "Suivant ({keys})",
     "reload": "Recharger ({keys})",
-    "peek": "<muted>Aperçu · </muted>{title}",
+    "peek": "<muted>Aperçu (Peek) · </muted>{title}",
     "keep": "Garder",
     "keep_title": "Garder comme onglet ({keys})",
     "open_split": "Ouvrir en vue partagée",
@@ -61,11 +61,11 @@
       "devtools": "Outils de développement"
     },
     "system_engine": {
-      "note": "Cette page est affichée par le moteur web du système. Les extensions ne peuvent ni la lire ni la remplir ; le blocage des publicités, Global Privacy Control et les outils de développement ne fonctionnent pas ici, et le site a ses propres connexions, distinctes de vos autres pages.",
-      "note_named": "Cette page est affichée par {engine}, {about}. Les extensions ne peuvent ni la lire ni la remplir ; le blocage des publicités, Global Privacy Control et les outils de développement ne fonctionnent pas ici, et le site a ses propres connexions, distinctes de vos autres pages.",
+      "note": "Cette page est affichée par le moteur web du système. Les extensions ne peuvent ni la lire ni la remplir ; le blocage des publicités, Global Privacy Control et les outils de développement ne fonctionnent pas ici. Lors de votre navigation sur cette page, vous ne pouvez pas utiliser les comptes déjà connectés au navigateur : vous devrez vous reconnecter.",
+      "note_named": "Cette page est affichée par {engine}, {about}. Les extensions ne peuvent ni la lire ni la remplir ; le blocage des publicités, Global Privacy Control et les outils de développement ne fonctionnent pas ici. Lors de votre navigation sur cette page, vous ne pouvez pas utiliser les comptes déjà connectés au navigateur : vous devrez vous reconnecter.",
       "open_in": "Ouvrir dans {engine}",
       "open_switch": "Ouvrir ce site dans {engine}",
-      "open_hint": "Pour tout {site} : ses pages s’ouvrent dans {engine}, {about}, qui lit les vidéos protégées. Les extensions ne peuvent ni lire ni remplir ses pages, les publicités ne sont pas bloquées et le site vous redemande de vous connecter. La page se recharge.",
+      "open_hint": "S’applique à l’ensemble de {site} : ses pages s’ouvrent dans {engine}, {about}, qui lit les vidéos protégées. Les extensions ne peuvent ni lire ni remplir ses pages, les publicités ne sont pas bloquées et le site vous redemande de vous connecter. La page se recharge.",
       "always": "Toujours, pour ses vidéos"
     },
     "permissions": {
@@ -95,17 +95,17 @@
     "block_ads": {
       "label": "Bloquer les publicités",
       "switch": "Bloquer les publicités sur ce site",
-      "hint": "Pour tout {site}. La page se recharge."
+      "hint": "S’applique à l’ensemble de {site}. La page se recharge."
     },
     "third_party_cookies": {
       "label": "Autoriser les cookies tiers",
       "switch": "Autoriser les cookies tiers sur ce site",
-      "hint": "Pour tout {site} : ses pages peuvent utiliser les cookies d’autres sites, ce dont une application web peut avoir besoin. La page se recharge."
+      "hint": "S’applique à l’ensemble de {site} : ses pages peuvent utiliser les cookies d’autres sites, ce dont une application web peut avoir besoin. La page se recharge."
     },
     "site_shortcuts": {
       "label": "Raccourcis du site prioritaires",
       "switch": "Ce site reçoit les touches des raccourcis en premier",
-      "hint": "Pour tout {site} : le site peut utiliser lui-même les touches des raccourcis de Magnetite, et un raccourci ne s’exécute que si le site n’utilise pas ses touches. Les chiffres qui choisissent un onglet ou un espace restent réservés à Magnetite."
+      "hint": "Les raccourcis clavier ne sont exécutés par Magnetite que s’ils ne sont pas déjà utilisés par le site. De ce fait, durant votre navigation sur {site}, certains raccourcis de Magnetite ne seront pas utilisables. Notez cependant que les raccourcis permettant d’accéder à un onglet ou un espace restent réservés à Magnetite."
     },
     "dev_mode": {
       "label": "Mode développeur",
@@ -122,7 +122,7 @@
       "clear": "Effacer",
       "nothing": "Rien à effacer ici : cela ne fonctionne que pour les sites web.",
       "moved": "Rien n’a été supprimé : la page n’est plus sur {domain}.",
-      "cookies": "Cookies : {removed} supprimés",
+      "cookies": "Cookies supprimés : {removed}",
       "cookies_failed": "Impossible de supprimer les cookies",
       "storage_one": "Stockage : {done} sur {count} origine",
       "storage_many": "Stockage : {done} sur {count} origines",
@@ -134,7 +134,7 @@
     "window_title": "Capture",
     "click_element": "Cliquer sur un élément",
     "element_off": "Sélection d’élément indisponible",
-    "element_off_hint": "La page a bougé pendant le figeage ; la sélection d’élément est désactivée pour cette capture",
+    "element_off_hint": "La page a bougé au moment de la figer ; la sélection d’élément est désactivée pour cette capture",
     "drag_region": "Sélectionner une zone",
     "visible": "Partie visible",
     "full_page": "Page entière",
@@ -142,14 +142,14 @@
     "padding_off": "Marge désactivée",
     "context_on": "Contexte activé",
     "context_off": "Contexte désactivé",
-    "context_hint": "Copier aussi en texte le sélecteur, le balisage et les styles de l’élément, avec le fichier de l’image : pour un ticket ou un agent de programmation"
+    "context_hint": "Copier aussi en texte le sélecteur, le balisage et les styles de l’élément, avec le fichier de l’image : utile pour ouvrir une issue ou pour un agent IA de codage"
   },
   "capture_toast": {
     "busy": "Capture : {what}…",
     "failed": "Échec de la capture : {error}",
     "dismiss": "Ignorer",
     "dismiss_capture": "Ignorer la capture",
-    "label": "Capture, {width} sur {height} pixels",
+    "label": "Capture, {width} × {height} pixels",
     "cut_at": "Page coupée à {px} px (taille limite)",
     "save": "Enregistrer…",
     "share": "Partager…",
@@ -168,9 +168,9 @@
     "title": "Dossier partagé",
     "add": "Ajouter à la barre latérale",
     "added": "Ajouté",
-    "summary_one": "{count} onglet. Rien n’est ouvert tant que vous ne l’ouvrez pas.",
-    "summary_many": "{count} onglets. Rien n’est ouvert tant que vous ne l’ouvrez pas.",
-    "summary_other": "{count} onglets. Rien n’est ouvert tant que vous ne l’ouvrez pas.",
+    "summary_one": "{count} onglet. Rien n’est chargé tant que vous ne l’ouvrez pas.",
+    "summary_many": "{count} onglets. Rien n’est chargé tant que vous ne l’ouvrez pas.",
+    "summary_other": "{count} onglets. Rien n’est chargé tant que vous ne l’ouvrez pas.",
     "unreadable": "Impossible de lire ce lien",
     "unreadable_hint": "Il a peut-être été tronqué en chemin. Redemandez-le."
   },

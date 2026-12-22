@@ -23,14 +23,14 @@
       "links": "Ouvrir un type de lien",
       "keyboard_lock": "Prendre le contrôle de votre clavier",
       "pointer_lock": "Prendre le contrôle du pointeur de la souris",
-      "other": "Utiliser une autre fonction"
+      "other": "Utiliser une autre fonctionnalité"
     }
   },
   "download": {
     "canceled": "Téléchargement annulé",
     "failed": "Échec du téléchargement",
     "progress": "{received} sur {total}",
-    "so_far": "{received} reçus",
+    "so_far": "{received} téléchargés",
     "paused": "En pause · {progress}",
     "missing": "Déplacé ou supprimé",
     "done": "Téléchargé · {size}",
@@ -41,7 +41,7 @@
     "download": "Télécharger",
     "dismiss": "Ignorer",
     "installing": "Installation de Magnetite {version}…",
-    "installing_detail": "Magnetite redémarre une fois prêt. Vos onglets sont conservés, sauf ceux d’un espace privé.",
+    "installing_detail": "Magnetite redémarrera une fois prêt. Vos onglets sont conservés, sauf ceux d’un espace privé.",
     "available": "Magnetite {version} est disponible",
     "restart_detail": "Redémarrez pour l’utiliser. Vos onglets sont conservés, sauf ceux d’un espace privé.",
     "download_detail": "Téléchargez-la depuis la page de publication.",
