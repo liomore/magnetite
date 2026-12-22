@@ -1,0 +1,26 @@
+{
+  "profile": {
+    "label": "Profil",
+    "hint": "Chaque profil garde ses propres mots de passe, informations de contact et cartes. Les boutons ci-dessous ouvrent les informations du profil choisi dans le menu déroulant, tandis que les interrupteurs valent pour tous les profils."
+  },
+  "passwords": {
+    "title": "Mots de passe",
+    "offer": "Proposer d’enregistrer les mots de passe",
+    "offer_hint": "Après une connexion, Magnetite demande s’il faut conserver le mot de passe, et le saisira automatiquement à l'avenir. Si la synchronisation n'est pas activée, les mots de passe enregistrés restent uniquement sur cet ordinateur.",
+    "manage": "Voir les mots de passe enregistrés…",
+    "test_key": "Cette session utilise la clé de test de Chromium (--mock-keychain) : ce qu’elle enregistre n’est pas protégé par votre trousseau.",
+    "breach": "Recevoir une notification si les mots de passe sont présents dans une fuite de données",
+    "breach_hint": "Quand cette option est activée, Chromium demande à un service de Google, à chaque connexion, si le mot de passe figure dans une fuite connue.",
+    "breach_hint_help": "Seul un fragment chiffré du mot de passe est envoyé."
+  },
+  "forms": {
+    "title": "Remplissage automatique des formulaires",
+    "addresses": "Enregistrer et remplir les informations de contact",
+    "addresses_hint": "Votre navigateur peut remplir pour vous les noms, adresses, numéros de téléphone et adresses e-mail que vous choisirez d'enregistrer. Lorsque vous remplissez de nouvelles informations, Magnetite vous demandera si vous souhaitez les enregistrer.",
+    "addresses_manage": "Voir les informations enregistrées…",
+    "cards": "Enregistrer et remplir les cartes de paiement",
+    "cards_hint": "Votre navigateur peut remplir pour vous les informations de carte pour les formulaires de paiement. Ces informations sont conservées sur cet ordinateur, et Magnetite vous demandera avant d’en enregistrer.",
+    "cards_manage": "Voir les cartes enregistrées…"
+  },
+  "footer": "Ces listes sont des fonctionnalités proposées par le moteur Chromium ; elles s’ouvrent par-dessus cette page. Les extensions faisant office de gestionnaires de mots de passe (tel que Bitwarden) fonctionnent en complément, ou à la place du gestionnaire fourni par Chromium."
+}

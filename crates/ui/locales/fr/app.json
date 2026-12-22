@@ -1,0 +1,281 @@
+{
+  "mini": {
+    "back": "Précédent",
+    "forward": "Suivant",
+    "reload": "Recharger",
+    "address": "Adresse",
+    "address_placeholder": "Rechercher ou saisir une URL",
+    "copy_link": "Copier le lien",
+    "open_as_tab": "Ouvrir comme nouvel onglet",
+    "open_as_tab_tip": "Ouvrir comme nouvel onglet (⌘O)",
+    "open_in": "Ouvrir dans {space}",
+    "other_space": "Ouvrir dans un autre espace",
+    "profile": "Utiliser le profil {name}",
+    "close": "Fermer (⌘W)"
+  },
+  "peek": {
+    "close": "Fermer (Échap)",
+    "open_as_tab": "Ouvrir comme nouvel onglet (Ctrl+O)",
+    "open_as_tab_mac": "Ouvrir comme nouvel onglet (⌘O)",
+    "split": "Ouvrir en vue partagée",
+    "open_link": "Ouvrir le lien en aperçu (Peek)",
+    "open_image": "Ouvrir l’image en aperçu (Peek)",
+    "search": "Rechercher en aperçu (dans Peek)"
+  },
+  "isolated": {
+    "open_link": "Ouvrir le lien dans un onglet en mode Isolé"
+  },
+  "page_menu": {
+    "search_for": "Rechercher « {text} » avec {engine}",
+    "copy_link_text": "Copier le texte du lien",
+    "open_image_new_window": "Ouvrir l’image dans une nouvelle fenêtre"
+  },
+  "panel": {
+    "close": "Fermer le panneau"
+  },
+  "window_buttons": {
+    "minimize": "Réduire",
+    "maximize": "Agrandir ou restaurer"
+  },
+  "pip": {
+    "back_to_tab": "Revenir à l’onglet",
+    "minimize": "Réduire",
+    "back": "Reculer de 15 secondes",
+    "play": "Lire",
+    "pause": "Mettre en pause",
+    "forward": "Avancer de 15 secondes"
+  },
+  "quit_hint": "Appuyez à nouveau sur ⌘Q pour quitter",
+  "devtools": {
+    "dock_side": "Ancrer DevTools sur le côté",
+    "separate": "Ouvrir DevTools dans une fenêtre séparée",
+    "dock_bottom": "Ancrer DevTools en bas",
+    "dock_right": "Ancrer DevTools à droite",
+    "close": "Fermer DevTools",
+    "device_toolbar": "Afficher ou masquer la barre d’appareils"
+  },
+  "shortcuts": {
+    "not_keys": "Ceci n'est pas une combinaison de touches valide : {keys}",
+    "needs_modifier": "Un raccourci doit contenir Ctrl ou Alt, ou être une touche de fonction.",
+    "needs_modifier_mac": "Un raccourci doit contenir ⌘, ⌃ ou ⌥, ou être une touche de fonction.",
+    "fixed": "Ces touches sont réservées : {what}.",
+    "taken": {
+      "keep_peek": "Garder un aperçu (Peek) comme onglet",
+      "quit": "Quitter",
+      "app_switcher": "le sélecteur d’applications du système",
+      "system_search": "la recherche du système",
+      "close_window": "la fermeture de la fenêtre",
+      "tab_by_place": "le choix d’un onglet par sa position",
+      "space_by_place": "le choix d’un espace par sa position"
+    }
+  },
+  "system_engine": {
+    "webkit_about": "le moteur web du Mac (WebKit)",
+    "webview2_about": "le moteur de Microsoft Edge, fourni avec Windows (WebView2)",
+    "stores_unreadable": "Impossible de lire la liste des magasins de données de {engine}.",
+    "moved": "La vidéo protégée n’a pas pu être lue sur {site} : ce site s’ouvrira désormais dans {engine}.",
+    "set_in_settings": "Réglages → Vidéo protégée ouvre ce site dans {engine}. Modifiez ce choix à cet endroit.",
+    "list_full": "La liste contient déjà {max} sites. Retirez-en un d’abord dans Réglages → Vidéo protégée."
+  },
+  "screen_share": {
+    "tab_hint": "Seuls les onglets chargés de ce profil sont listés."
+  },
+  "names": {
+    "first_space": "Personnel",
+    "private": "Privé",
+    "private_profile": "{name} (privé)",
+    "isolated": "Onglet en mode isolé",
+    "isolated_for": "Onglet en mode isolé : {title}",
+    "new_space": "Nouvel espace",
+    "new_folder": "Nouveau dossier",
+    "new_profile": "Nouveau profil",
+    "shared_folder": "Dossier partagé",
+    "favorites": "Favoris",
+    "pull_requests": "Pull requests",
+    "merge_requests": "Merge requests",
+    "issues": "Issues"
+  },
+  "pages": {
+    "welcome": "Bienvenue",
+    "downloads": "Téléchargements"
+  },
+  "files": {
+    "capture": "Capture Magnetite {date} à {time}",
+    "recording": "Enregistrement Magnetite {date} à {time}"
+  },
+  "capture": {
+    "full_page": "page entière",
+    "set": "clair et sombre en trois tailles",
+    "not_visible": "la page n’est pas visible",
+    "too_large": "la page est trop grande pour être capturée",
+    "video_cut": "la vidéo n’a pas pu être écrite jusqu’au bout ({name})",
+    "nothing_recorded": "la page n’a rien affiché à enregistrer"
+  },
+  "notices": {
+    "folder_link_copied": "Lien du dossier copié",
+    "copy_failed": "Impossible de copier",
+    "isolated_not_moved": "Impossible de conserver les données de cet onglet : ses cookies n’ont pas pu être lus. Rien n’a changé.",
+    "added": "« {title} » ajouté",
+    "link_copied": "Lien copié",
+    "file_copied": "Fichier copié",
+    "path_copied": "Chemin copié",
+    "file_gone": "Ce fichier a été déplacé ou supprimé.",
+    "show_file_failed": "Impossible d’afficher le fichier",
+    "copy_file_failed": "Impossible de copier le fichier",
+    "trash_failed": "Impossible de placer ce fichier dans la corbeille.",
+    "retry_failed": "Impossible de relancer ce téléchargement.",
+    "bookmark_saved": "Ajouté aux signets de {space}",
+    "bookmark_not_saved": "Non ajouté : ce signet existe déjà, ou il n’y a pas de page à conserver",
+    "bookmark_private": "L’espace privé ne permet pas de conserver de signets",
+    "bookmark_moved": "Déplacé dans les signets de {space}",
+    "bookmarks_moved_some": "Déplacés dans les signets de {space}. Ce qui ne peut pas devenir un signet reste épinglé",
+    "bookmark_not_moved": "Non déplacé : aucune page ne peut devenir un signet",
+    "capture_copied": "Capture copiée",
+    "no_capture": "Aucune capture à copier",
+    "split_full": "La vue partagée peut accueillir jusqu’à quatre pages",
+    "extension_needs_page": "Ouvrez d’abord une page : les extensions agissent sur la page affichée."
+  },
+  "errors": {
+    "space_not_private": "Un espace ne peut pas être privé. Pour la navigation privée, ouvrez l’espace privé.",
+    "profile_gone": "Ce profil n’existe plus.",
+    "space_gone": "Cet espace n’existe plus.",
+    "spaces_gone": "Ces espaces n’existent plus.",
+    "folder_gone": "Ce dossier n’existe plus.",
+    "no_extension": "Ce n’est pas une extension.",
+    "no_web_address": "Ce n’est pas l’adresse d’une page web.",
+    "no_website": "Ce n’est pas l’adresse d’un site web.",
+    "dialog_failed": "Impossible d’ouvrir la boîte de dialogue.",
+    "closing": "Magnetite est en cours de fermeture.",
+    "folder_unusable": "Ce dossier ne peut pas être utilisé.",
+    "browser_missing": "Ce navigateur n’est pas présent sur cet ordinateur.",
+    "not_on_computer": "absent de cet ordinateur",
+    "nothing_to_import": "{name} ne contient rien à importer",
+    "file_nothing_to_import": "Le fichier ne contient rien à importer",
+    "bookmarks_file_too_large": "Ce fichier est trop volumineux pour être un fichier de signets.",
+    "download_broke_off": "Le téléchargement s’est interrompu : {error}",
+    "data_dir_open": "Impossible d’ouvrir le dossier de données.",
+    "favorite_gone": "Ce favori n’existe plus."
+  },
+  "share": {
+    "empty": "Ce dossier n’a aucun onglet à partager",
+    "too_much": "Contenu trop volumineux pour un seul lien",
+    "unreadable": "Impossible de lire ce lien",
+    "private": "L’espace privé ne conserve pas de dossiers"
+  },
+  "downloads": {
+    "choose_folder": "Enregistrer les téléchargements dans"
+  },
+  "adblock": {
+    "about": {
+      "easylist": "Publicités de la plupart des sites internationaux.",
+      "easyprivacy": "Traqueurs et les outils de mesure d’audience.",
+      "easylist_germany": "Publicités des sites en allemand. À utiliser avec EasyList.",
+      "peter_lowe": "Serveurs des régies publicitaires et des sociétés de pistage.",
+      "ublock": "Correctifs pour éviter que les sites soient dysfonctionnels en raison du filtrage, notamment ceux vérifiant l'affichage et le fonctionnement des publicités et traqueurs, et qui affichent des messages « désactivez votre bloqueur de publicités » empêchant la navigation."
+    },
+    "unreachable": "Téléchargement impossible : {error}",
+    "too_large": "La liste est plus volumineuse que prévu.",
+    "not_a_list": "Le fichier téléchargé n’est pas une liste de filtres."
+  },
+  "smart": {
+    "store_failed": "Impossible d’enregistrer le compte : {error}",
+    "remove_failed": "Impossible de retirer le compte : {error}",
+    "connect_first": "Connectez d’abord un compte {service}.",
+    "connect_to_fill": "Connectez un compte {service} pour remplir ce dossier.",
+    "other_device": "Ce dossier intelligent a été ajouté ou modifié sur un autre appareil. Activez-le ici pour le remplir avec des données issues de comptes connectés à cet appareil.",
+    "no_login": "Le serveur n’a pas indiqué à quel compte appartient le jeton.",
+    "enter_server": "Saisissez l’adresse du serveur.",
+    "bad_server": "Veuillez vérifier l'adresse du serveur.",
+    "no_user_name": "Ne mettez pas de nom d’utilisateur dans l’adresse.",
+    "https_only": "Veuillez utiliser une adresse en https://.",
+    "unreachable": "Impossible de joindre {host} : {error}",
+    "unexpected": "Réponse inattendue : {error}",
+    "too_much": "Le serveur a envoyé plus de données qu’une liste d’éléments ne peut en contenir.",
+    "token_rejected": "Le jeton a été refusé. Veuillez en créer un nouveau, et reconnectez-vous.",
+    "denied": "Accès refusé ou trop de requêtes. Réessayez plus tard ou vérifiez les droits du jeton.",
+    "not_found": "Introuvable. Veuillez vérifier l’adresse du serveur.",
+    "status": "Le serveur a répondu {code}."
+  },
+  "sync": {
+    "still_connecting": "La connexion au serveur de synchronisation est toujours en cours...",
+    "in_a_chain": "Cet appareil fait déjà partie d’une chaîne de synchronisation. Quittez-la d’abord.",
+    "ignored_empty": "Une barre latérale synchronisée sans espaces a été ignorée ; en attente d’une barre utilisable.",
+    "bad_address": "ce n’est pas une adresse de serveur de synchronisation : {url}",
+    "user_name": "l’adresse du serveur de synchronisation ne doit pas contenir de nom d’utilisateur",
+    "https_only": "le serveur de synchronisation exige une adresse https:// (http simple uniquement pour cet ordinateur) : {url}",
+    "remember_deletion": "impossible de mémoriser la suppression : {error}",
+    "unreadable_answer": "le serveur de synchronisation a envoyé une réponse que cette version ne sait pas lire",
+    "status_400": "le serveur de synchronisation n’a pas compris la requête",
+    "status_401": "le serveur de synchronisation n’a pas accepté la signature de cet appareil (l’horloge est-elle à l’heure ?)",
+    "status_403": "le serveur de synchronisation a refusé la connexion : il n’accepte pas de nouvelles chaînes de synchronisation, le code d’invitation est faux, ou bien la chaîne à laquelle vous tentez d'accéder à atteint son maximum d'appareils",
+    "status_404": "le serveur de synchronisation n'a pas reconnu cette chaîne",
+    "status_408": "la requête a mis trop de temps à atteindre le serveur de synchronisation",
+    "status_409": "un autre appareil a écrit en premier ; nouvel essai",
+    "status_410": "cette chaîne de synchronisation vient d’être supprimée",
+    "status_413": "cette chaîne de synchronisation a épuisé son espace de stockage sur le serveur",
+    "busy": "le serveur de synchronisation est occupé ; nous essayerons plus tard",
+    "server_error": "le serveur de synchronisation a rencontré une erreur ; nous essayerons plus tard",
+    "status": "le serveur de synchronisation a répondu {status}",
+    "unreachable": "impossible de joindre le serveur de synchronisation : {error}",
+    "too_much": "le serveur de synchronisation a envoyé plus de données qu’une collection ne peut en contenir",
+    "store_code": "impossible d’enregistrer le code de synchronisation : {error}",
+    "already_in_chain": "cet appareil fait déjà partie d’une chaîne de synchronisation ; quittez-la d’abord",
+    "no_chain": "Il n'existe pas de chaîne de synchronisation avec ce code sur {server}",
+    "not_in_chain": "cet appareil ne fait partie d’aucune chaîne de synchronisation",
+    "going_back": "{name} : le serveur a la version {remote}, mais cet appareil a la version {seen} ; pas de retour en arrière",
+    "unreadable": "lecture impossible ; Magnetite est-il à jour ?",
+    "no_spaces": "il n’y a aucun espace",
+    "newer_format": "une version plus récente de Magnetite a synchronisé des données ; mettez Magnetite à jour sur cet appareil pour restaurer la synchronisation",
+    "version_failed": "{name}, version {version} : {error}",
+    "no_data_yet": "{name} : cette chaîne ne contient pas encore de données ; synchronisez d’abord l’appareil qui l’a créée",
+    "overflow": "{name} : dépassement du numéro de version",
+    "wrong_version": "{name} : le serveur a confirmé la version {acked} pour une écriture de la version {next} ; ignoré",
+    "wrote_first": "{name} : un autre appareil a écrit en premier ; nous allons réessayer dans quelques instants...",
+    "devices_unreadable": "appareils : lecture impossible ; Magnetite est-il à jour ?",
+    "devices_going_back": "appareils : le serveur a la version {remote}, mais cet appareil a la version {seen} ; pas de retour en arrière",
+    "devices_gone": "appareils : le serveur n’en a aucun, mais cet appareil a la version {seen} ; pas de retour en arrière",
+    "devices_busy": "appareils : d’autres appareils continuaient d’écrire en premier ; nouvel essai plus tard",
+    "delete_pending": "Vous avez quitté la chaîne de synchronisation, mais le serveur ne l’a pas encore supprimée ({error}). Magnetite réessaiera à son prochain démarrage."
+  },
+  "update": {
+    "bad_signature": "La signature de la mise à jour est mal formée.",
+    "not_release_key": "La mise à jour n’est pas signée avec la clé de publication de Magnetite.",
+    "bad_description": "La description de la mise à jour est mal formée.",
+    "unreachable": "Cannot put the update in place: {error}",
+    "too_much": "Le serveur de mise à jour a envoyé plus de données que prévu.",
+    "restart_failed": "Redémarrage impossible : {error}",
+    "place_failed": "Impossible d'enregistrer le fichier de mise à jour : {error}",
+    "no_file": "Aucun fichier pour la mise à jour.",
+    "no_folder": "Aucun dossier pour la mise à jour.",
+    "stranded": "Votre Magnetite se trouve toujours dans {path} ; replacez-le manuellement avant de mettre à jour.",
+    "prepare_failed": "Impossible de préparer la mise à jour : {error}",
+    "mismatch": "Le fichier téléchargé ne correspond pas à la mise à jour signée.",
+    "save_failed": "Impossible d’enregistrer la mise à jour : {error}",
+    "start_failed": "Impossible de lancer la mise à jour : {error}",
+    "not_installed": "La mise à jour n’a pas réussi. Veuillez réessayer, et autorisez le programme d’installation à apporter des modifications quand Windows le demande.",
+    "did_not_start": "La mise à jour n’a pas démarré.",
+    "no_app": "La mise à jour ne contient aucune application.",
+    "other_app": "La mise à jour est prévue pour une application différente.",
+    "no_team": "Ce Magnetite n’est pas signé par l'équipe de développement. Téléchargez la mise à jour depuis la page de publication.",
+    "not_ours": "La mise à jour n’est pas signée par les développeurs de Magnetite.",
+    "not_notarized": "macOS n’accepte pas cette mise à jour, car elle n'a pas été correctement authentifiée par votre mac. Téléchargez-la depuis la page de publication.",
+    "move_aside_failed": "Impossible de mettre de côté l’ancienne application : {error}",
+    "swap_failed": "Impossible de mettre la nouvelle application en place : {error}",
+    "swap_failed_stranded": "Impossible de mettre la nouvelle application en place : {error}. Votre Magnetite se trouve maintenant dans {path} ; replacez-le manuellement.",
+    "still_marked": "Impossible de préparer la mise à jour (elle reste marquée comme en cours de téléchargement). Téléchargez-la depuis la page de publication.",
+    "no_identifier": "L’application de la mise à jour n’a pas d’identifiant.",
+    "no_software_centre": "Aucun gestionnaire de paquets trouvé.",
+    "open_failed": "Impossible d’ouvrir {name} : {error}"
+  },
+  "json_viewer": {
+    "json": "JSON",
+    "raw": "Brut",
+    "filter": "Filtrer",
+    "expand_all": "Tout développer",
+    "collapse_all": "Tout réduire",
+    "pretty": "Mettre en forme",
+    "no_match": "Aucun résultat",
+    "more": "Afficher plus",
+    "console": "Le JSON de cette page est $json.data, son texte est $json.text."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "profile": {
+    "label": "Profil",
+    "hint": "Chaque profil a ses propres extensions, avec leurs propres données. Tout ce qui suit concerne le profil choisi ici :"
+  },
+  "list": {
+    "label": "Vos extensions",
+    "label_of": "Extensions de {profile}",
+    "hint": "Les interrupteurs ci-dessous permettent de placer les extensions dans la barre latérale, au-dessus de vos onglets. L’option « Épingler » de la page des extensions de Chromium fonctionne aussi.",
+    "hint_of": "Les interrupteurs ci-dessous permettent de placer les extensions dans la barre latérale, au-dessus de vos onglets, dans les espaces de {profile}. L’option « Épingler » de la page des extensions de Chromium fonctionne aussi.",
+    "empty": "Aucune extension installée pour l’instant.",
+    "empty_of": "Aucune extension installée dans {profile} pour l’instant.",
+    "in_sidebar": "{extension} dans la barre latérale"
+  },
+  "elsewhere": {
+    "label": "Dans vos autres profils",
+    "hint": "Non installées dans {profile}. « Ajouter » ouvre la page de l’extension dans le Chrome Web Store.",
+    "hint_help": "Une extension s’installe profil par profil. La page s’ouvre dans un onglet lié à {profile}, où vous confirmez l’installation.",
+    "in": "Dans {profiles}",
+    "add": "Ajouter à {profile}",
+    "not_from_store": "En dehors du Chrome Web Store"
+  },
+  "manage": {
+    "label": "Installer et gérer",
+    "hint_of": "L’installation, la suppression, la désactivation et l’accès aux sites se gèrent sur les pages de Chromium. Elles s’ouvrent dans un onglet lié à {profile}.",
+    "hint_shared": "La suppression, la désactivation et l’accès aux sites se gèrent sur la page des extensions de Chromium. Tous vos espaces utilisent le profil principal et partagent donc ces extensions.",
+    "hint": "La suppression, la désactivation et l’accès aux sites se gèrent sur la page des extensions de Chromium.",
+    "button": "Gérer les extensions"
+  }
+}

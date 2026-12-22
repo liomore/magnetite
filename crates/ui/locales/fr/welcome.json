@@ -1,0 +1,242 @@
+{
+  "title": "Bienvenue",
+  "steps": {
+    "welcome": "Bienvenue",
+    "sync": "Vos appareils",
+    "import": "Vos onglets",
+    "privacy": "Recherche et publicités",
+    "look": "Apparence",
+    "habits": "Onglets et liens",
+    "done": "Prêt",
+    "position": "Étape {step} sur {total}"
+  },
+  "rail_note": "Aucun compte, aucune télémétrie. Tout ce qui est demandé ici se trouve aussi dans les Réglages.",
+  "count": {
+    "spaces_one": "{count} espace",
+    "spaces_many": "{count} espaces",
+    "spaces_other": "{count} espaces",
+    "tabs_one": "{count} onglet",
+    "tabs_many": "{count} onglets",
+    "tabs_other": "{count} onglets",
+    "bookmarks_one": "{count} signet",
+    "bookmarks_many": "{count} signets",
+    "bookmarks_other": "{count} signets"
+  },
+  "start": {
+    "title": "Bienvenue dans Magnetite",
+    "intro": "Un navigateur construit autour d’une barre latérale : des espaces pour vos activités, des onglets qui se rangent tout seuls, et aucune donnée sur vous collectée où que ce soit.",
+    "again": "Les questions du premier démarrage, une nouvelle fois. Rien de ce que vous avez réglé ne change tant que vous ne choisissez rien.",
+    "new": {
+      "title": "Je découvre Magnetite",
+      "hint": "Importez vos onglets d’un autre navigateur et répondez à quelques courtes questions."
+    },
+    "join": {
+      "title": "J’utilise déjà Magnetite",
+      "hint": "Saisissez le code de synchronisation d’un autre appareil : vos espaces et onglets viendront de là."
+    }
+  },
+  "sketch": {
+    "favorites": "Favoris",
+    "pinned": "Épinglés",
+    "today": "Aujourd’hui",
+    "spaces": "Espaces"
+  },
+  "sync": {
+    "syncing_title": "Cet appareil est synchronisé",
+    "join": {
+      "title": "Rejoindre vos autres appareils",
+      "intro": "Saisissez les 24 mots que Réglages → Synchronisation affiche sur un appareil déjà synchronisé. Cet appareil reprend alors la barre latérale des autres, chiffrée de bout en bout ; le serveur ne voit jamais son contenu.",
+      "syncing": "Vos espaces, onglets épinglés et favoris arrivent de la chaîne, ainsi que les délais de rangement des onglets, l’endroit où s’ouvrent les liens et vos raccourcis. Il n’y a rien à importer."
+    },
+    "create": {
+      "title": "Synchroniser vos autres appareils",
+      "intro": "Facultatif. Avec la synchronisation, vos espaces, onglets épinglés et favoris sont les mêmes sur tous vos ordinateurs, chiffrés avant de quitter celui-ci. Sans compte. Cela peut attendre : la même option se trouve dans Réglages → Synchronisation.",
+      "syncing": "Saisissez les 24 mots ci-dessous sur vos autres appareils, dans Réglages → Synchronisation ou sur leur page de bienvenue. Ils reprendront la barre latérale de celui-ci."
+    }
+  },
+  "import": {
+    "title": "Importez vos onglets",
+    "intro": "Choisissez un navigateur pour voir ce qu’il contient. Magnetite lit ses onglets ouverts et épinglés, ses groupes d’onglets et ses signets, jamais les mots de passe, les cookies ni l’historique, et rien ne quitte cet ordinateur. Tout est importé quand vous commencez à naviguer.",
+    "none_found": "Aucun autre navigateur trouvé sur cet ordinateur.",
+    "browser": {
+      "reading": "Lecture…",
+      "failed": "Lecture impossible",
+      "blocked": "Bloqué par macOS",
+      "empty": "Rien à importer",
+      "not_coming": "Non importé",
+      "coming": "Sera importé",
+      "all_off": "Tous les espaces désactivés",
+      "unread": "Afficher son contenu",
+      "error": "{browser} : {error}"
+    },
+    "sidebar": {
+      "title": "Votre barre latérale au démarrage",
+      "hint": "Chaque ligne est un espace : une barre latérale distincte pour une partie de votre journée, comme le travail ou la vie privée, avec ses propres onglets. Vous passez d’un espace à l’autre dans la barre latérale. Changez ici un nom ou une icône, ou désactivez un espace dont vous ne voulez pas."
+    },
+    "from": {
+      "spaces": "De {browser}",
+      "spaces_favorites_one": "De {browser}, avec {count} favori",
+      "spaces_favorites_many": "De {browser}, avec {count} favoris",
+      "spaces_favorites_other": "De {browser}, avec {count} favoris",
+      "plain": "De {browser} : il n’a pas d’espaces, tout est donc importé en un seul. Donnez-lui le nom de votre choix.",
+      "plain_favorites_one": "De {browser} : il n’a pas d’espaces, tout est donc importé en un seul. Donnez-lui le nom de votre choix. {count} favori est aussi importé.",
+      "plain_favorites_many": "De {browser} : il n’a pas d’espaces, tout est donc importé en un seul. Donnez-lui le nom de votre choix. {count} favoris sont aussi importés.",
+      "plain_favorites_other": "De {browser} : il n’a pas d’espaces, tout est donc importé en un seul. Donnez-lui le nom de votre choix. {count} favoris sont aussi importés."
+    },
+    "space": {
+      "choose_icon": "Choisir une icône",
+      "icon_of": "Icône de l’espace {name}",
+      "name_of": "Nom de l’espace {name}",
+      "bring_along": "Importer {name}",
+      "stays_behind": "Non importé",
+      "contents": "{tabs}, {bookmarks}",
+      "same_name": "Un autre espace importé s’appelle « {name} » : celui-ci reste un espace distinct, sous le nom « {final} »."
+    },
+    "passwords": "<b>Les mots de passe et les extensions</b> ne sont pas lus. Magnetite proposera d’enregistrer un mot de passe à votre prochaine connexion, et les extensions Chrome, dont les gestionnaires de mots de passe, s’installent depuis le Chrome Web Store (Réglages → Extensions).",
+    "safari": "<b>Vous venez de Safari ?</b> macOS protège ses onglets contre les autres applications. Exportez-y vos signets (Fichier → Exporter → Signets…) et importez ensuite le fichier dans Réglages → Signets."
+  },
+  "privacy": {
+    "title": "Recherche et publicités",
+    "intro": "Deux choix sur ce qui quitte cet ordinateur. Magnetite lui-même n’envoie rien nulle part.",
+    "search": {
+      "label": "Rechercher avec",
+      "hint": "Utilisé quand ce que vous saisissez dans la barre de commandes n’est pas une adresse web. Rien ne lui est envoyé avant une recherche ; d’autres moteurs sont proposés dans Réglages → Recherche."
+    },
+    "ads": {
+      "label": "Publicités et traqueurs",
+      "hint": "Les sites web chargent les publicités et les traqueurs depuis des adresses connues. Une liste de filtres recense ces adresses, et Magnetite bloque ce qui y figure avant le chargement. Chaque liste est téléchargée auprès de son éditeur, qui voit votre adresse IP comme n’importe quel site web ; ce que vous consultez n’est jamais envoyé.",
+      "list_from": "Depuis {host}.",
+      "recommended": {
+        "title": "Bloquer avec les listes recommandées",
+        "hint_one": "{count} liste contre les publicités, les traqueurs et les messages « désactivez votre bloqueur de publicités ».",
+        "hint_many": "{count} listes contre les publicités, les traqueurs et les messages « désactivez votre bloqueur de publicités ».",
+        "hint_other": "{count} listes contre les publicités, les traqueurs et les messages « désactivez votre bloqueur de publicités »."
+      },
+      "own": {
+        "title": "Choisir moi-même les listes",
+        "hint_one": "{count} liste au total, à activer une par une.",
+        "hint_many": "{count} listes au total, à activer une par une.",
+        "hint_other": "{count} listes au total, à activer une par une.",
+        "none": "Choisissez au moins une liste : sans liste, rien n’est bloqué."
+      },
+      "off": {
+        "title": "Ne pas bloquer",
+        "hint": "Rien n’est téléchargé. Vous pourrez activer le blocage plus tard dans Réglages → Blocage de contenu."
+      },
+      "fetched_first_site_one": "Rien n’est encore téléchargé : la liste sera récupérée à l’ouverture de votre premier site web.",
+      "fetched_first_site_many": "Rien n’est encore téléchargé : les listes seront récupérées à l’ouverture de votre premier site web.",
+      "fetched_first_site_other": "Rien n’est encore téléchargé : les listes seront récupérées à l’ouverture de votre premier site web.",
+      "fetched_on_continue_one": "Rien n’est encore téléchargé : la liste sera récupérée quand vous continuerez.",
+      "fetched_on_continue_many": "Rien n’est encore téléchargé : les listes seront récupérées quand vous continuerez.",
+      "fetched_on_continue_other": "Rien n’est encore téléchargé : les listes seront récupérées quand vous continuerez.",
+      "lists_on": "Ces listes sont activées.",
+      "failed": "Impossible de configurer le blocage des publicités : {error}"
+    }
+  },
+  "look": {
+    "title": "Apparence",
+    "intro": "La barre latérale et les pages propres à Magnetite ; les pages web gardent leur propre style. Cette page suit vos choix. Chaque espace pourra ensuite avoir sa couleur et son arrière-plan, dans Réglages → Apparence.",
+    "layout": {
+      "label": "Précédent, suivant et adresse",
+      "hint": "En haut de la barre latérale, ce qui laisse toute la hauteur de la fenêtre à la page, ou dans une barre en travers de la fenêtre, comme dans la plupart des navigateurs. Avec cette barre, la barre latérale peut aussi être placée à droite.",
+      "sidebar": "Dans la barre latérale",
+      "top_bar": "Dans une barre en haut",
+      "top_bar_right": "En haut, barre latérale à droite"
+    },
+    "text_size": {
+      "label": "Taille du texte",
+      "hint": "Celle de la barre latérale, de la barre de commandes et des pages comme celle-ci. Les pages web ont leur propre zoom.",
+      "small": "Petite",
+      "normal": "Normale",
+      "large": "Grande",
+      "largest": "Très grande"
+    },
+    "density": {
+      "label": "Lignes de la barre latérale",
+      "hint": "La hauteur des lignes d’onglets et leur espacement.",
+      "compact": "Compactes",
+      "comfortable": "Confortables",
+      "spacious": "Aérées"
+    }
+  },
+  "habits": {
+    "title": "Onglets et liens",
+    "intro": "Magnetite range derrière vous : les pages que vous ne regardez pas cessent d’occuper la mémoire, et les onglets oubliés quittent la barre latérale. Voici les réglages de départ, que la plupart des gens conservent.",
+    "unload": {
+      "title": "Décharger une page hors écran depuis",
+      "hint": "Une page déchargée n’occupe pas de mémoire. Son onglet reste, et la page se recharge quand vous l’ouvrez. Les favoris restent chargés."
+    },
+    "archive": {
+      "title": "Archiver un onglet du jour inutilisé depuis",
+      "hint": "Les onglets du jour sont ceux que vous ouvrez au fil de la navigation. Laissé aussi longtemps de côté, un onglet passe de la barre latérale à l’archive, où vous le retrouvez. Les onglets épinglés et les favoris restent."
+    },
+    "links": {
+      "title": "Ouvrir les liens d’autres applications dans",
+      "hint": "Les liens de Mail, Slack et d’autres applications, quand Magnetite est votre navigateur par défaut. Une mini-fenêtre est une petite fenêtre à part ; un clic déplace sa page dans un espace."
+    },
+    "something_else": "Autre valeur"
+  },
+  "done": {
+    "title": "Tout est prêt",
+    "intro": "Voici vos choix ; tous peuvent être modifiés dans les Réglages.",
+    "intro_importing": "Vos onglets sont importés quand vous commencez à naviguer. Voici vos choix ; tous peuvent être modifiés dans les Réglages.",
+    "tabs": {
+      "label": "Onglets",
+      "from": "De {browsers}",
+      "browser": "{browser} ({spaces}, {tabs})",
+      "and": "{rest} et {last}",
+      "fresh": "Un nouveau départ, rien d’importé"
+    },
+    "search": {
+      "label": "Recherche",
+      "own": "La vôtre"
+    },
+    "ads": {
+      "label": "Publicités et traqueurs",
+      "off": "Non bloqués",
+      "on_one": "Bloqués avec {count} liste",
+      "on_many": "Bloqués avec {count} listes",
+      "on_other": "Bloqués avec {count} listes"
+    },
+    "tabs_left": {
+      "label": "Onglets délaissés",
+      "archived": "Déchargés après {unload}, archivés après {archive}",
+      "never_archived": "Déchargés après {unload}, jamais archivés",
+      "a_while": "un moment"
+    },
+    "look": {
+      "label": "Apparence",
+      "summary": "{layout}, {text}",
+      "sidebar": "Tout dans la barre latérale",
+      "top_bar": "Une barre en haut",
+      "top_bar_right": "Une barre en haut, la barre latérale à droite",
+      "small": "petit texte",
+      "normal": "texte normal",
+      "large": "grand texte",
+      "largest": "très grand texte",
+      "percent": "texte à {percent} %"
+    },
+    "sync": {
+      "label": "Synchronisation",
+      "on": "Avec vos autres appareils",
+      "off": "Uniquement sur cet ordinateur"
+    },
+    "more_keys": "D’autres raccourcis dans Réglages → Raccourcis.",
+    "default_browser": {
+      "label": "Faire de Magnetite le navigateur par défaut",
+      "hint": "Les liens de Mail, Slack et d’autres applications s’ouvriront alors ici. macOS vous demande de confirmer juste après le début de la navigation."
+    },
+    "import_failed_one": "{failures} Rien n’a été importé. Recommencez pour continuer sans.",
+    "import_failed_many": "{failures} Rien n’a été importé. Recommencez pour continuer sans eux.",
+    "import_failed_other": "{failures} Rien n’a été importé. Recommencez pour continuer sans eux."
+  },
+  "actions": {
+    "skip": "Passer les questions",
+    "go_through": "Y répondre",
+    "go_on_without": "Continuer sans",
+    "not_now": "Pas maintenant",
+    "start_fresh": "Repartir de zéro",
+    "importing": "Importation…",
+    "start": "Commencer à naviguer"
+  }
+}
