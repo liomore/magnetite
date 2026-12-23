@@ -100,6 +100,13 @@ pub(crate) struct WindowState {
     pub sidebar_drag: Vec<DraggableRegion>,
     /// Last draggable regions reported by the top bar page (window coordinates).
     pub top_bar_drag: Vec<DraggableRegion>,
+    /// Last draggable regions reported by the developer bar page (its own
+    /// coordinates). On Windows it drags the window while it is at the
+    /// window's top, with the window's buttons (`CaptionButtons.tsx`).
+    pub dev_bar_drag: Vec<DraggableRegion>,
+    /// Last draggable regions reported by the cookie bar page, as
+    /// `dev_bar_drag`.
+    pub cookie_bar_drag: Vec<DraggableRegion>,
     /// The developer bar shows above this window's pages
     /// (`set_dev_bar_visible`).
     pub dev_bar_visible: bool,
@@ -168,6 +175,8 @@ impl WindowState {
             shown: None,
             sidebar_drag: Vec::new(),
             top_bar_drag: Vec::new(),
+            dev_bar_drag: Vec::new(),
+            cookie_bar_drag: Vec::new(),
             dev_bar_visible: false,
             cookie_bar_visible: false,
             split_dividers: Vec::new(),
@@ -1107,8 +1116,8 @@ pub(crate) fn prepare_context(ctx: &RequestContext) -> bool {
     // Light or dark as the user's settings have it. Also the system's: a
     // profile may still hold an earlier choice.
     crate::color_mode::apply(ctx, Engine::global().lock().color_mode);
-    // Extensions' popups at the page's corner on the sidebar's side.
-    crate::frame::apply_popup_side(ctx, Engine::global().lock().sidebar_side);
+    // Extensions' popups at the page's corner next to their buttons.
+    crate::frame::apply_popup_side(ctx, Engine::global().popups_at_right());
     set
 }
 
