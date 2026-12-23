@@ -42,7 +42,7 @@
     },
     "tabs": {
       "label": "Onglets et archive",
-      "intro": "Tout onglet fermé rejoint l’archive, tout comme les onglets du jour inactifs après le délai choisi. Vous pouvez les rouvrir à tout moment tant qu’ils sont conservés dans l’archive."
+      "intro": "Tout onglet fermé rejoint l’archive, tout comme les onglets inactifs après le délai choisi. Vous pouvez les rouvrir à tout moment tant qu’ils sont conservés dans l’archive."
     },
     "links": {
       "label": "Liens",
@@ -277,12 +277,12 @@
       "title": "Rangement",
       "hint": "Définissez comment Magnetite gère les onglets que vous n’utilisez plus. Tout onglet archivé peut être rouvert tant qu’il reste dans l’archive.",
       "archive_after": {
-        "label": "Archiver les onglets du jour après",
+        "label": "Archiver automatiquement les onglets après",
         "hint": "Les onglets épinglés et les favoris ne sont jamais archivés. Vous pouvez définir un délai différent pour un espace précis dans ses réglages (section Espaces)."
       },
       "clear_keeps_current": {
         "label": "« Effacer » conserve l’onglet actif",
-        "hint": "Le bouton « Effacer » (au-dessus de vos onglets du jour) les archive tous, sauf l’onglet actif et les pages de sa vue partagée. Si l’option est désactivée, tous les onglets du jour sont archivés."
+        "hint": "Le bouton « Effacer » (au-dessus de vos onglets) les archive tous, sauf l’onglet actif et les pages de sa vue partagée. Si l’option est désactivée, tous les onglets sont archivés, y compris l'onglet actif quand vous appuyez sur le bouton."
       },
       "keep_archived": {
         "label": "Conserver les onglets archivés pendant",
@@ -294,8 +294,8 @@
         "hint": "Les onglets déchargés restent visibles dans la barre latérale et se rechargent dès que vous les ouvrez. Ce déchargement automatique permet de garder une multitude d’onglets sous la main sans saturer la mémoire."
       },
       "unload_first": {
-        "label": "Décharger les onglets du jour avant de les archiver",
-        "hint": "Remplace le bouton d’archive d’un onglet du jour chargé par un signe moins (comme sur un onglet épinglé) : un premier clic (ou un clic du milieu) décharge la page sans fermer l’onglet, et un second clic l’archive. Si l’option est désactivée, un seul clic archive directement l’onglet."
+        "label": "Décharger les onglets avant de les archiver",
+        "hint": "Remplace le bouton d’archive d’un onglet chargé par un signe moins (comme sur un onglet épinglé) : un premier clic (ou un clic sur le bouton du milieu de la souris) décharge la page sans fermer l’onglet, et un second clic l’archive. Si l’option est désactivée, un seul clic archive directement l’onglet."
       },
       "load_pinned": {
         "label": "Charger les onglets épinglés au démarrage",
@@ -311,15 +311,15 @@
       "title": "Navigation entre onglets",
       "new_tab_opens": {
         "label": "Un nouvel onglet ouvre",
-        "hint": "Ouvre la barre de commandes, ou la page de nouvel onglet de l’extension {name} dans vos onglets du jour. L’espace privé et les espaces dont le profil ne dispose pas de {name} continuent d’ouvrir la barre de commandes.",
-        "hint_several": "Ouvre la barre de commandes, ou la page de nouvel onglet fournie par l’extension du profil actif ({names}) dans vos onglets du jour. L’espace privé et les espaces sans extension dédiée continuent d’ouvrir la barre de commandes.",
+        "hint": "Ouvre la barre de commandes, ou la page de nouvel onglet de l’extension {name} dans vos onglets. L’espace privé et les espaces dont le profil ne dispose pas de {name} continuent d’ouvrir la barre de commandes.",
+        "hint_several": "Ouvre la barre de commandes, ou la page de nouvel onglet fournie par l’extension du profil actif ({names}) dans vos onglets. L’espace privé et les espaces sans extension dédiée continuent d’ouvrir la barre de commandes.",
         "command_bar": "La barre de commandes",
         "extension": "La page d’une extension",
         "named_in": "{name} dans {profile}"
       },
       "new_tabs": {
         "label": "Position des nouveaux onglets",
-        "hint": "Place les nouveaux onglets (et le bouton « Nouvel onglet ») en haut ou en bas de vos onglets du jour. Les onglets restaurés ou désépinglés apparaissent toujours en haut.",
+        "hint": "Place les nouveaux onglets (et le bouton « Nouvel onglet ») en haut ou en bas de vos onglets. Les onglets restaurés ou désépinglés apparaissent toujours en haut.",
         "top": "En haut",
         "bottom": "En bas"
       },
