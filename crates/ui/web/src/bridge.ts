@@ -543,6 +543,8 @@ export interface MenuRowData {
   separator?: boolean;
   label?: string;
   icon?: string;
+  /** The address whose page icon the row shows (`MenuItem`'s `favicon`). */
+  favicon?: string;
   dot?: string;
   title?: string;
   hint?: string;
@@ -552,6 +554,8 @@ export interface MenuRowData {
   disabled?: boolean;
   danger?: boolean;
   confirm?: string;
+  /** It does something of its own on a middle click or Cmd+click (`MenuItem`'s `onMiddleClick`). */
+  middle?: boolean;
   items?: MenuRowData[];
   filter?: { placeholder: string; none: string };
 }
@@ -560,6 +564,24 @@ export interface MenuRowData {
 export interface MenuData {
   token: string;
   rows: MenuRowData[];
+}
+
+/** A row of the menu window picked: `path` is its place, `middle` says a middle click or Cmd+click picked it. */
+export interface MenuPick {
+  token: string;
+  path: number[];
+  middle?: boolean;
+}
+
+/**
+ * One entry of a page's history (`history_entries`): `step` is how many
+ * entries it is from the current one, negative back, 0 the current one.
+ * `title` is empty for a page that had none.
+ */
+export interface HistoryEntry {
+  step: number;
+  url: string;
+  title: string;
 }
 
 /** The sizes of the slim sidebar's icons. */
@@ -650,10 +672,11 @@ export interface SyncSettings {
 export type ChosenProfile = { id: Id } | { new: string } | "private";
 
 export type Command =
-  /** A menu of the sidebar's in a window of its own (`menuWindow.ts`), at (`x`, `y`) in this page's points. */
-  | { cmd: "menu_window"; menu: MenuData; x: number; y: number; width: number; height: number }
-  | { cmd: "get_menu" }
-  | { cmd: "menu_pick"; token: string; path: number[] }
+  /** A menu of the sidebar's in a window of its own (`menuWindow.tsx`), at (`x`, `y`) in this page's points; `top_bar`: a menu of the top bar's. */
+  | { cmd: "menu_window"; menu: MenuData; x: number; y: number; width: number; height: number; top_bar?: boolean }
+  | { cmd: "get_menu"; token: string }
+  /** `middle`: picked by a middle click or Cmd+click, on a row that has one (`MenuRowData.middle`). */
+  | { cmd: "menu_pick"; token: string; path: number[]; middle?: boolean }
   /** The slim sidebar takes its full width while it shows what needs the room. */
   | { cmd: "slim_expand"; on: boolean }
   | { cmd: "ready" }
@@ -674,8 +697,12 @@ export type Command =
   | { cmd: "extension_options"; id: string }
   | { cmd: "manage_extension"; id: string }
   | { cmd: "go_forward" }
-  /** Middle click on back (-1), reload (0) or forward (1): that page of the front page's history in a new tab. */
-  | { cmd: "open_history_tab"; step: -1 | 0 | 1 }
+  /** Middle click on back (-1), reload (0) or forward (1), or on an entry of their menus (`HistoryEntry.step`): that page of the front page's history in a new tab; with `url`, only if that entry is still this address. */
+  | { cmd: "open_history_tab"; step: number; url?: string }
+  /** The front page's history, for back's and forward's menus. */
+  | { cmd: "history_entries" }
+  /** A pick in back's or forward's menu: the front page goes `step` entries through its history at once, if that entry is still `url`. */
+  | { cmd: "go_to_history"; step: number; url: string }
   | { cmd: "reload"; id?: Id }
   /** The system's share menu at (`x`, `y`) on the screen (`screenX`, `screenY`). */
   | { cmd: "share"; id: Id; x: number; y: number }
@@ -1079,8 +1106,10 @@ export interface MediaDevice {
 interface Replies {
   get_state: UiState;
   find_query: FindQuery;
-  /** The menu the menu window shows (`menuWindow.ts`). */
-  get_menu: MenuData;
+  /** The menu the menu window shows (`menuWindow.tsx`), handed out once and only for its token: `null` after that or for another token. */
+  get_menu: MenuData | null;
+  /** The front page's history, oldest first, the current entry included. */
+  history_entries: { entries: HistoryEntry[] };
   get_settings: Info;
   /** `width`: the strip this window takes for the hover distance asked about, in points (Auto and the limits resolved). `shown`: the docked sidebar is on screen to show it. */
   hover_distance: { width: number; shown: boolean };
@@ -1193,7 +1222,7 @@ declare global {
       /** The empty page: where the pages over it are now. */
       pageCards: (at: PageCards) => void;
       /** A row of the menu window was picked (`menuWindow.ts`). */
-      menuPick: (pick: { token: string; path: number[] }) => void;
+      menuPick: (pick: MenuPick) => void;
       /** The find bar's search went so (`find.rs`). */
       findResult: (r: FindResult) => void;
       /** The find bar's keys were pressed again: it takes them, its text selected. */
@@ -1392,7 +1421,7 @@ const panelBottoms = signal<boolean>();
 const captures = signal<CaptureEvent>();
 const records = signal();
 const pageCards = cached<PageCards>();
-const menuPicks = signal<{ token: string; path: number[] }>();
+const menuPicks = signal<MenuPick>();
 const findResults = signal<FindResult>();
 const findFocuses = signal();
 
