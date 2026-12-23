@@ -33,10 +33,6 @@
   "panel": {
     "close": "Fermer le panneau"
   },
-  "window_buttons": {
-    "minimize": "Réduire",
-    "maximize": "Agrandir ou restaurer"
-  },
   "pip": {
     "back_to_tab": "Revenir à l’onglet",
     "minimize": "Réduire",

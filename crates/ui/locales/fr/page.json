@@ -13,6 +13,13 @@
     "minimize": "Réduire",
     "maximize": "Agrandir"
   },
+  "history_menu": {
+    "show_all": "Afficher tout l’historique"
+  },
+  "window_buttons": {
+    "minimize": "Réduire",
+    "maximize": "Agrandir ou restaurer"
+  },
   "site_state": {
     "camera_and_microphone": "Caméra et micro utilisés",
     "camera": "Caméra utilisée",

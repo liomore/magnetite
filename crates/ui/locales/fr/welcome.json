@@ -168,7 +168,7 @@
     },
     "archive": {
       "title": "Archiver un onglet inutilisé après",
-      "hint": "Les onglets ouverts au fil de la navigation quittent la barre latérale pour rejoindre l’archive au bout d'un délai déterminé, où vous pourrez toujours les retrouver. Les onglets épinglés et les favoris ne sont jamais archivés."
+      "hint": "Les onglets ouverts au fil de la navigation quittent la barre latérale pour rejoindre l’archive au bout d’un délai déterminé, où vous pourrez toujours les retrouver. Les onglets épinglés et les favoris ne sont jamais archivés."
     },
     "links": {
       "title": "Ouvrir les liens d’autres applications dans",
