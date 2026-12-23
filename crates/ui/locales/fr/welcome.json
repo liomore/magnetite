@@ -25,7 +25,7 @@
   "start": {
     "title": "Bienvenue dans Magnetite",
     "intro": "Un navigateur qui réconcilie la protection de vos données avec une nouvelle façon de penser la navigation sur le web : des espaces pour organiser vos activités, des onglets qui trouvent leur place, et aucune collecte de données que vous ne puissiez contrôler, où que ce soit, par qui que ce soit.",
-    "again": "Retrouvez ici les étapes de configuration initiale. Vos réglages actuels restent intacts tant que vous ne les modifiez pas.",
+    "again": "Voici à nouveau les étapes de configuration initiale. Vos réglages actuels restent intacts tant que vous ne les modifiez pas.",
     "new": {
       "title": "Je découvre Magnetite",
       "hint": "Importez vos onglets depuis un autre navigateur et personnalisez Magnetite en quelques clics."
@@ -161,14 +161,14 @@
   },
   "habits": {
     "title": "Onglets et liens",
-    "intro": "Magnetite garde votre navigation fluide et ordonnée : les pages inactives libèrent la mémoire et les onglets oubliés sont archivés automatiquement. Voici les réglages par défaut, qui conviennent à la plupart des usages.",
+    "intro": "Magnetite garde votre navigation fluide et ordonnée : les pages inactives libèrent la mémoire, et les onglets sont archivés automatiquement. Voici les réglages par défaut, qui conviennent à la plupart des usages.",
     "unload": {
       "title": "Décharger une page inactive après",
-      "hint": "Une page déchargée n’occupe plus de mémoire. Son onglet reste visible dans la barre latérale et se recharge dès que vous l’ouvrez. Les favoris restent chargés."
+      "hint": "Une page déchargée n’occupe plus de mémoire. Son onglet reste visible dans la barre latérale et se recharge dès que vous l’ouvrez. Les favoris restent chargés en permanence."
     },
     "archive": {
       "title": "Archiver un onglet inutilisé après",
-      "hint": "Les onglets ouverts au fil de la navigation quittent la barre latérale pour rejoindre l’archive au bout d'un délai déterminé, où vous pourrez toujours le retrouver. Les onglets épinglés et les favoris ne sont jamais archivés."
+      "hint": "Les onglets ouverts au fil de la navigation quittent la barre latérale pour rejoindre l’archive au bout d'un délai déterminé, où vous pourrez toujours les retrouver. Les onglets épinglés et les favoris ne sont jamais archivés."
     },
     "links": {
       "title": "Ouvrir les liens d’autres applications dans",
@@ -178,8 +178,8 @@
   },
   "done": {
     "title": "Tout est prêt",
-    "intro": "Voici un récapitulatif de vos choix ; vous pourrez les ajuster à tout moment dans les Réglages.",
-    "intro_importing": "Vos onglets seront importés dès que vous commencerez à naviguer. Voici un récapitulatif de vos choix ; vous pourrez les ajuster à tout moment dans les Réglages.",
+    "intro": "Voici un récapitulatif de vos choix. Vous pourrez les ajuster à tout moment dans les Réglages.",
+    "intro_importing": "Vos onglets seront importés dès que vous commencerez à naviguer. Voici un récapitulatif de vos choix. vous pourrez les ajuster à tout moment dans les Réglages.",
     "tabs": {
       "label": "Onglets",
       "from": "Depuis {browsers}",
