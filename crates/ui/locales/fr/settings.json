@@ -282,7 +282,7 @@
       },
       "clear_keeps_current": {
         "label": "« Effacer » conserve l’onglet actif",
-        "hint": "Le bouton « Effacer » (au-dessus de vos onglets) les archive tous, sauf l’onglet actif et les pages de sa vue partagée. Si l’option est désactivée, tous les onglets sont archivés, y compris l'onglet actif quand vous appuyez sur le bouton."
+        "hint": "Le bouton « Effacer » (au-dessus de vos onglets) les archive tous, sauf l’onglet actif et les pages de sa vue partagée. Si l’option est désactivée, tous les onglets sont archivés, y compris l’onglet actif quand vous appuyez sur le bouton."
       },
       "keep_archived": {
         "label": "Conserver les onglets archivés pendant",
@@ -746,7 +746,7 @@
     },
     "conflict": {
       "label": "Quand un site utilise le même raccourci",
-      "hint": "Définissez, pour chaque raccourci, qui est prioritaire lorsqu’une page web est active.",
+      "hint": "Pour chaque raccourci, définissez si le navigateur ou la page web active est prioritaire pour recevoir le raccourci.",
       "hint_help": "« Magnetite d’abord » : le navigateur intercepte toujours le raccourci (la page ne le reçoit jamais). « La page d’abord » : la page ou l’application web peut utiliser ce raccourci, et Magnetite ne prend le relais que si elle l’ignore."
     },
     "first": {
@@ -754,7 +754,7 @@
       "magnetite": "Magnetite d’abord",
       "page": "La page d’abord",
       "magnetite_hint": "La page ne reçoit jamais ce raccourci",
-      "page_hint": "La page peut utiliser ce raccourci ; sinon Magnetite l’exécute"
+      "page_hint": "La page peut utiliser ce raccourci , sinon Magnetite l’exécute"
     },
     "reset": {
       "title": "Rétablir {keys} ({first})",
@@ -766,7 +766,7 @@
     "the_space": "l’espace",
     "recording": "Appuyez sur la combinaison souhaitée · Échap pour annuler",
     "system_wide": "Dans toutes les applications",
-    "system_wide_hint": "Le système transmet ce raccourci à Magnetite depuis n’importe quelle application (y compris ses propres fenêtres). Seule cette combinaison est transmise, jamais le reste de votre saisie. Ce raccourci global est propre à cet appareil et n’est pas synchronisé.",
+    "system_wide_hint": "Le système transmet ce raccourci à Magnetite depuis n’importe quelle application, y compris Magnetite. Seule cette combinaison est transmise, jamais le reste de votre saisie. Ce raccourci est propre à cet appareil et n’est pas synchronisé.",
     "unused": "{keys} (indisponible ici)",
     "unused_hint": "Ce raccourci est réservé par le système ou déjà utilisé par une autre application sur cet appareil",
     "no_keys": "Aucun raccourci",
